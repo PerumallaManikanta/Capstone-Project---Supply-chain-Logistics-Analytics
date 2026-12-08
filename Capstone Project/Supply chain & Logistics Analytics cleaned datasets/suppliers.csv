@@ -1,0 +1,146 @@
+﻿supplier_id,supplier_name,city,state,category,rating,payment_terms,lead_time_days,onboarded_date,status
+SUP0130,zenith traders pvt. ltd.,Visakhapatnam,Andhra Pradesh,Components,4.4,Net 30,14,2017-06-11,Active
+SUP0120,Star Enterprises Ltd,Bengaluru,Karnataka,Components,2.9,Net 45,14,2019-05-06,Active
+SUP0040,Pioneer Distributors Ltd,Bengaluru,Karnataka,Finished Goods,4.6,Net 45,21,2018-10-26,Active
+SUP0046,Pioneer Distributors LLP,Ahmedabad,Gujarat,Raw Material,3.5,Advance,10,2017-12-19,Active
+SUP0085,Royal Industries Inc,Mumbai,Maharashtra,Components,4.7,Advance,14,2018-08-09,Active
+SUP0091,Delta Exports LLP,Chennai,Tamil Nadu,Components,4.8,Net 30,14,2020-08-21,Active
+SUP0010,Bharat Industries Pvt. Ltd.,Jaipur,Rajasthan,Components,3.5,Net 60,14,2025-01-01,Inactive
+SUP0058,Eagle Manufacturing LLP,Kolkata,West Bengal,Raw Material,2.3,Net 60,10,2025-01-01,Active
+SUP0132,bharat logistics llp,Pune,Maharashtra,Components,4.5,Net 60,35,2021-02-08,Blacklisted
+SUP0090,Vertex Logistics Inc,Kochi,Kerala,Components,3.5,Net 60,10,2021-11-05,Unknown
+SUP0094,Sunrise Traders LLP,Delhi,Delhi,Finished Goods,3.5,Net 30,3,2016-09-04,Blacklisted
+SUP0002,Royal Manufacturing Ltd,Lucknow,Uttar Pradesh,Components,4.1,Net 45,10,2018-10-10,Blacklisted
+SUP0087,OMNI SUPPLIES INC,Pune,Maharashtra,Raw Material,4.1,Net 45,14,2018-09-27,Active
+SUP0054,Eagle Distributors Pvt. Ltd.,Pune,Maharashtra,Raw Material,4.3,Net 30,14,2019-08-27,Active
+SUP0148,Eagle Industries LLP,Chennai,Tamil Nadu,Packaging,2.2,Net 30,35,2021-03-15,Blacklisted
+SUP0061,Prime Manufacturing LLP,Jaipur,Rajasthan,Raw Material,2.8,Net 30,14,2018-04-24,Blacklisted
+SUP0052,Apex Exports Inc,Pune,Maharashtra,Components,2.9,Net 60,35,2020-06-08,Inactive
+SUP0021,Metro Distributors Inc,Delhi,Delhi,Components,4.7,Advance,21,2016-08-29,Active
+SUP0013,Bharat Manufacturing LLP,Mumbai,Maharashtra,Components,2.4,Net 60,5,2017-02-18,Active
+SUP0012,PIONEER TRADERS LLP,Mumbai,Maharashtra,Components,4.2,Net 30,35,2025-01-01,Inactive
+SUP0109,Bharat Traders Inc,Hyderabad,Telangana,Raw Material,3.5,Net 60,14,2022-09-06,Unknown
+SUP0030,Sunrise Distributors Inc,Ahmedabad,Gujarat,Raw Material,4.5,Net 30,14,2016-10-13,Unknown
+SUP0101,Zenith Manufacturing Ltd,Bengaluru,Karnataka,Packaging,3.9,Net 45,3,2022-02-24,Active
+SUP0048,Bharat Exports Ltd,Pune,Maharashtra,Packaging,3.8,Net 60,35,2022-09-21,Blacklisted
+SUP0019,Metro Enterprises Inc,Visakhapatnam,Andhra Pradesh,Raw Material,3.0,Net 45,14,2016-03-14,Active
+SUP0106,Pioneer Industries Pvt Ltd,Jaipur,Rajasthan,Finished Goods,3.5,Net 60,5,2022-08-17,Active
+SUP0081,Eagle Supplies Inc,Mumbai,Maharashtra,Finished Goods,2.2,Advance,14,2022-09-25,Active
+SUP0088,Prime Manufacturing Ltd,Kolkata,West Bengal,Packaging,4.5,Advance,14,2022-07-09,Active
+SUP0141,Delta Supplies LLP,Ahmedabad,Gujarat,Finished Goods,2.6,Net 45,7,2020-06-23,Active
+SUP0008,Metro Industries Inc,Kochi,Kerala,Components,3.4,Net 45,14,2017-01-01,Active
+SUP0072,Metro Distributors Pvt Ltd,Ahmedabad,Gujarat,Raw Material,3.9,Net 60,28,2020-12-13,Blacklisted
+SUP0034,Royal Manufacturing Ltd,Kolkata,West Bengal,Finished Goods,3.8,Net 30,28,2020-03-06,Active
+SUP0135,Prime Logistics Inc,Chennai,Tamil Nadu,Components,4.7,Net 30,14,2018-11-11,Blacklisted
+SUP0113,Delta Traders Pvt Ltd,Bengaluru,Karnataka,Packaging,3.5,Net 30,10,2018-03-28,Unknown
+SUP0028,Sunrise Industries LLP,Lucknow,Uttar Pradesh,Components,4.1,Net 45,14,2025-01-01,Active
+SUP0100,Metro Distributors LLP,Ahmedabad,Gujarat,Raw Material,3.3,Net 45,14,2016-02-25,Active
+SUP0139,Pioneer Exports Inc,Pune,Maharashtra,Packaging,2.9,Net 30,35,2023-02-07,Active
+SUP0037,PRIME INDUSTRIES INC,Delhi,Delhi,Finished Goods,4.8,Net 30,10,2025-01-01,Active
+SUP0050,Apex Logistics Pvt. Ltd.,Jaipur,Rajasthan,Finished Goods,3.9,Net 30,35,2018-09-27,Active
+SUP0011,Prime Manufacturing LLP,Lucknow,Uttar Pradesh,Packaging,2.2,Net 30,14,2022-12-09,Inactive
+SUP0099,Apex Exports LLP,Bengaluru,Karnataka,Raw Material,4.4,Net 30,35,2019-05-03,Active
+SUP0016,APEX TRADERS LLP,Chennai,Tamil Nadu,Components,2.3,Advance,7,2015-10-06,Inactive
+SUP0007,Global Logistics Inc,Kolkata,West Bengal,Components,4.4,Net 30,28,2020-04-01,Active
+SUP0006,Bharat Exports Inc,Bengaluru,Karnataka,Components,3.4,Net 45,14,2021-07-22,Blacklisted
+SUP0097,Apex Manufacturing LLP,Ahmedabad,Gujarat,Components,4.0,Net 30,21,2018-12-14,Active
+SUP0059,SUNRISE ENTERPRISES PVT LTD,Ahmedabad,Gujarat,Components,2.8,Net 45,7,2015-11-20,Blacklisted
+SUP0092,STAR LOGISTICS LLP,Chennai,Tamil Nadu,Components,4.6,Net 60,5,2018-01-22,Active
+SUP0104,pioneer distributors ltd,Lucknow,Uttar Pradesh,Finished Goods,5.0,Advance,21,2022-12-16,Active
+SUP0079,bharat supplies pvt. ltd.,Visakhapatnam,Andhra Pradesh,Packaging,2.2,Net 30,14,2018-05-19,Active
+SUP0003,Vertex Supplies Inc,Mumbai,Maharashtra,Finished Goods,2.3,Net 45,14,2019-01-21,Active
+SUP0119,Sunrise Distributors Inc,Kolkata,West Bengal,Components,4.4,Net 30,10,2018-02-16,Inactive
+SUP0075,Vertex Manufacturing Pvt Ltd,Pune,Maharashtra,Components,2.5,Advance,5,2021-03-28,Active
+SUP0045,Zenith Industries Inc,Pune,Maharashtra,Packaging,2.3,Net 30,28,2021-12-08,Blacklisted
+SUP0066,Bharat Distributors LLP,Kochi,,Finished Goods,2.4,Net 30,7,2019-02-28,Blacklisted
+SUP0035,Vertex Exports Pvt. Ltd.,Pune,Maharashtra,Finished Goods,3.5,Net 30,14,2018-12-04,Active
+SUP0133,global distributors llp,Chennai,Tamil Nadu,Raw Material,4.4,Advance,3,2015-10-03,Active
+SUP0083,vertex logistics ltd,Kolkata,West Bengal,Components,2.3,Net 45,35,2025-01-01,Unknown
+SUP0067,Metro Logistics Pvt. Ltd.,Jaipur,Rajasthan,Packaging,2.2,Net 30,35,2019-01-25,Active
+SUP0068,Pioneer Supplies Pvt Ltd,Visakhapatnam,Andhra Pradesh,Finished Goods,2.4,Net 45,14,2025-01-01,Inactive
+SUP0029,Omni Exports Pvt. Ltd.,Ahmedabad,,Raw Material,4.4,Advance,14,2021-04-02,Active
+SUP0005,Royal Logistics Inc,Jaipur,Rajasthan,Components,4.1,Net 60,3,2015-12-05,Blacklisted
+SUP0025,nova enterprises pvt ltd,Delhi,Delhi,Raw Material,5.0,Net 30,10,2022-12-13,Inactive
+SUP0086,Zenith Industries LLP,Hyderabad,Telangana,Components,4.2,Net 30,14,2019-01-30,Active
+SUP0055,Prime Enterprises Inc,Hyderabad,Telangana,Finished Goods,3.1,Net 30,28,2018-11-08,Inactive
+SUP0033,Apex Supplies LLP,Ahmedabad,Gujarat,Components,4.2,Net 45,35,2019-11-21,Blacklisted
+SUP0031,Prime Exports LLP,Ahmedabad,Gujarat,Raw Material,4.2,Net 60,21,2015-11-27,Inactive
+SUP0110,Metro Traders Ltd,Mumbai,Maharashtra,Packaging,4.6,Advance,21,2025-01-01,Active
+SUP0107,Royal Logistics Ltd,Visakhapatnam,Andhra Pradesh,Components,3.0,Net 45,10,2020-10-26,Active
+SUP0131,Vertex Industries Inc,Pune,Maharashtra,Raw Material,2.9,Net 45,28,2019-04-16,Blacklisted
+SUP0053,SUNRISE ENTERPRISES INC,Lucknow,Uttar Pradesh,Raw Material,3.4,Advance,7,2023-01-14,Active
+SUP0009,Prime Exports Ltd,Kochi,Kerala,Raw Material,3.8,Net 30,21,2018-06-13,Inactive
+SUP0096,SUNRISE ENTERPRISES PVT. LTD.,Lucknow,Uttar Pradesh,Components,2.3,Net 30,14,2020-09-10,Blacklisted
+SUP0114,Prime Industries Ltd,Visakhapatnam,Andhra Pradesh,Packaging,4.3,Net 30,28,2015-07-05,Active
+SUP0027,Metro Logistics Inc,Kochi,Kerala,Components,3.3,Net 45,21,2019-12-17,Unknown
+SUP0060,Royal Exports Pvt. Ltd.,Jaipur,Rajasthan,Packaging,4.0,Net 30,14,2016-10-09,Active
+SUP0004,Royal Exports LLP,Hyderabad,Telangana,Finished Goods,3.9,Net 60,21,2017-12-29,Active
+SUP0138,Global Exports Pvt. Ltd.,Mumbai,Maharashtra,Components,4.8,Net 30,35,2022-10-20,Inactive
+SUP0024,Apex Exports Pvt. Ltd.,Chennai,Tamil Nadu,Components,3.6,Advance,14,2015-04-24,Active
+SUP0070,BHARAT TRADERS LTD,Delhi,Delhi,Components,2.9,Net 30,14,2015-09-18,Active
+SUP0076,Global Manufacturing Inc,Jaipur,Rajasthan,Raw Material,3.9,Net 45,14,2018-01-24,Active
+SUP0102,sunrise distributors pvt ltd,Hyderabad,Telangana,Raw Material,2.2,Net 30,21,2015-11-11,Active
+SUP0073,Star Industries Inc,Mumbai,Maharashtra,Packaging,4.5,Net 45,5,2018-07-04,Active
+SUP0015,Global Manufacturing Pvt Ltd,Ahmedabad,Gujarat,Finished Goods,2.9,Net 45,14,2020-06-16,Active
+SUP0047,SUNRISE INDUSTRIES LTD,Chennai,Tamil Nadu,Components,2.9,Advance,35,2017-08-14,Inactive
+SUP0149,Royal Manufacturing Pvt Ltd,Delhi,,Packaging,2.5,Net 45,7,2018-07-21,Active
+SUP0128,Nova Exports Ltd,Kolkata,West Bengal,Packaging,3.3,Net 30,14,2025-01-01,Active
+SUP0116,Nova Enterprises Pvt. Ltd.,Lucknow,Uttar Pradesh,Raw Material,3.0,Advance,3,2025-01-01,Inactive
+SUP0032,METRO LOGISTICS LTD,Pune,Maharashtra,Components,4.5,Advance,14,2025-01-01,Blacklisted
+SUP0074,royal distributors pvt ltd,Delhi,Delhi,Components,3.2,Net 30,14,2021-04-19,Active
+SUP0082,Eagle Industries Ltd,Pune,Maharashtra,Components,3.1,Net 45,5,2016-04-12,Inactive
+SUP0117,Apex Distributors Ltd,Lucknow,Uttar Pradesh,Components,2.8,Net 45,5,2019-12-12,Active
+SUP0095,Star Enterprises Ltd,Mumbai,Maharashtra,Raw Material,3.4,Net 30,14,2022-02-01,Inactive
+SUP0142,Apex Industries Pvt Ltd,Visakhapatnam,Andhra Pradesh,Components,2.5,Net 30,21,2022-02-25,Unknown
+SUP0123,Vertex Enterprises Pvt Ltd,Bengaluru,Karnataka,Components,3.5,Net 45,28,2016-12-21,Active
+SUP0023,Metro Supplies Pvt. Ltd.,Delhi,Delhi,Components,2.4,Advance,35,2020-02-29,Inactive
+SUP0041,Apex Exports Pvt Ltd,Visakhapatnam,Andhra Pradesh,Finished Goods,4.0,Advance,3,2017-06-26,Inactive
+SUP0062,Apex Traders Inc,Bengaluru,Karnataka,Components,3.9,Net 45,10,2022-08-08,Active
+SUP0026,Omni Industries LLP,Kolkata,West Bengal,Raw Material,3.0,Net 30,14,2017-02-24,Blacklisted
+SUP0089,Vertex Enterprises Ltd,Hyderabad,Telangana,Components,2.5,Advance,5,2025-01-01,Active
+SUP0145,Eagle Traders Pvt Ltd,Kochi,Kerala,Components,2.6,Net 30,21,2016-01-26,Active
+SUP0042,Royal Supplies Pvt. Ltd.,Bengaluru,Karnataka,Packaging,4.1,Net 60,10,2017-02-27,Active
+SUP0125,Eagle Distributors LLP,New Delhi,Delhi,Components,2.8,Net 45,21,2021-05-14,Inactive
+SUP0126,Nova Manufacturing Pvt. Ltd.,New Delhi,Delhi,Components,3.5,Net 30,14,2020-04-01,Active
+SUP0136,vertex manufacturing pvt. ltd.,Visakhapatnam,Andhra Pradesh,Components,3.0,Advance,35,2021-04-22,Blacklisted
+SUP0084,pioneer supplies llp,Kochi,Kerala,Packaging,3.8,Net 30,14,2015-06-04,Active
+SUP0105,Eagle Logistics Ltd,Bengaluru,Karnataka,Components,2.8,Net 60,14,2025-01-01,Active
+SUP0056,OMNI EXPORTS PVT. LTD.,Jaipur,Rajasthan,Finished Goods,5.0,Net 45,7,2015-06-01,Active
+SUP0115,Delta Distributors Ltd,Ahmedabad,Gujarat,Components,3.2,Advance,14,2020-08-09,Unknown
+SUP0057,Eagle Distributors Pvt Ltd,Mumbai,Maharashtra,Components,3.5,Advance,14,2022-10-08,Active
+SUP0121,Apex Enterprises Pvt Ltd,Bengaluru,Karnataka,Components,4.5,Net 30,14,2021-11-26,Inactive
+SUP0111,Global Distributors Pvt Ltd,Kolkata,West Bengal,Finished Goods,4.6,Advance,7,2021-06-24,Inactive
+SUP0103,Vertex Enterprises Ltd,Pune,Maharashtra,Finished Goods,4.7,Advance,14,2025-01-01,Active
+SUP0049,delta distributors pvt. ltd.,Bengaluru,Karnataka,Raw Material,3.5,Net 45,14,2025-01-01,Active
+SUP0080,PRIME SUPPLIES PVT LTD,Bengaluru,Karnataka,Components,2.8,Net 45,21,2015-06-23,Unknown
+SUP0137,Delta Logistics Pvt. Ltd.,Visakhapatnam,Andhra Pradesh,Packaging,2.4,Net 45,3,2022-07-22,Active
+SUP0140,VERTEX SUPPLIES PVT. LTD.,Chennai,,Raw Material,4.8,Net 30,14,2018-09-13,Inactive
+SUP0129,Zenith Supplies Pvt Ltd,Visakhapatnam,Andhra Pradesh,Components,2.6,Net 30,5,2023-01-15,Active
+SUP0122,APEX EXPORTS LTD,Chennai,Tamil Nadu,Components,2.1,Net 45,28,2020-05-02,Inactive
+SUP0001,Bharat Traders LLP,Kochi,Kerala,Raw Material,2.4,Net 30,5,2020-08-31,Inactive
+SUP0039,Sunrise Manufacturing Ltd,Lucknow,Uttar Pradesh,Raw Material,4.3,Advance,14,2017-02-10,Active
+SUP0018,Vertex Industries Pvt Ltd,Ahmedabad,,Components,3.6,Net 60,5,2019-02-22,Unknown
+SUP0014,Sunrise Enterprises Pvt. Ltd.,Pune,Maharashtra,Raw Material,2.4,Net 30,3,2017-08-26,Unknown
+SUP0118,Metro Exports Pvt. Ltd.,Pune,Maharashtra,Components,2.3,Net 45,14,2022-06-05,Blacklisted
+SUP0051,Vertex Manufacturing Pvt. Ltd.,Delhi,Delhi,Finished Goods,2.4,Net 30,28,2015-01-05,Unknown
+SUP0143,Zenith Traders Pvt Ltd,Kochi,Kerala,Raw Material,3.5,Advance,28,2017-01-04,Active
+SUP0064,Prime Distributors LLP,Delhi,Delhi,Components,4.3,Net 45,28,2021-04-01,Blacklisted
+SUP0065,Prime Industries Pvt. Ltd.,Hyderabad,Telangana,Components,4.8,Net 45,14,2021-04-18,Inactive
+SUP0093,Bharat Exports Pvt. Ltd.,Pune,Maharashtra,Packaging,2.8,Net 60,14,2016-10-02,Active
+SUP0020,Prime Exports LLP,Bengaluru,Karnataka,Raw Material,2.4,Net 60,14,2016-06-19,Active
+SUP0124,Star Distributors Ltd,Pune,Maharashtra,Raw Material,3.0,Net 60,14,2022-03-11,Unknown
+SUP0077,Vertex Traders Ltd,Kolkata,West Bengal,Components,3.5,Net 30,10,2020-02-02,Active
+SUP0108,Global Enterprises Ltd,Bengaluru,Karnataka,Raw Material,4.8,Net 45,14,2021-10-14,Active
+SUP0071,Nova Industries Pvt. Ltd.,Visakhapatnam,Andhra Pradesh,Components,3.6,Net 30,3,2019-07-04,Active
+SUP0112,Zenith Distributors Pvt. Ltd.,Delhi,Delhi,Finished Goods,4.9,Net 60,3,2020-07-20,Unknown
+SUP0043,Global Distributors LLP,Chennai,Tamil Nadu,Raw Material,4.5,Net 60,7,2022-12-10,Active
+SUP0017,Bharat Exports Inc,Pune,Maharashtra,Raw Material,3.0,Net 45,21,2019-06-10,Active
+SUP0038,Star Traders LLP,Jaipur,Rajasthan,Raw Material,4.6,Net 30,28,2022-02-16,Unknown
+SUP0127,Nova Traders LLP,Bengaluru,Karnataka,Packaging,2.6,Net 45,14,2022-03-01,Active
+SUP0146,GLOBAL DISTRIBUTORS LLP,Chennai,Tamil Nadu,Raw Material,4.0,Advance,14,2017-04-28,Blacklisted
+SUP0078,Metro Supplies Inc,Bengaluru,Karnataka,Raw Material,4.1,Net 45,28,2019-12-16,Inactive
+SUP0069,Star Exports Pvt Ltd,Delhi,Delhi,Components,3.1,Net 30,3,2025-01-01,Active
+SUP0036,Apex Traders Ltd,Kochi,Kerala,Components,2.4,Net 30,14,2016-11-18,Active
+SUP0150,Prime Distributors LLP,Hyderabad,Telangana,Finished Goods,3.7,Net 30,3,2021-03-20,Active
+SUP0098,Zenith Distributors Ltd,Kochi,Kerala,Packaging,2.7,Net 30,21,2020-10-12,Unknown
+SUP0044,Apex Enterprises Ltd,Hyderabad,,Packaging,3.5,Net 45,3,2020-05-10,Active

@@ -1,0 +1,451 @@
+﻿complaint_id,order_id,customer_id,complaint_date,complaint_category,description,severity,status,resolution_days
+CMP00001,ORD105990,CUST0054,2024-01-04,Wrong item,Received a different product than ordered,High,Closed,14
+CMP00002,ORD102218,CUST0757,2024-01-12,Damaged goods,Packaging torn and items damaged in transit,High,Closed,6
+CMP00003,ORD100154,CUST0810,2024-01-13,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,9
+CMP00004,ORD102726,CUST0632,2024-01-17,Damaged goods,Goods were damaged on arrival,High,Resolved,2
+CMP00005,ORD104559,CUST0087,2024-01-17,Late delivery,Shipment delayed beyond the promised date,Medium,In Progress,0
+CMP00006,ORD101823,CUST0074,2024-01-18,Late delivery,Order arrived after the promised delivery date,Low,Closed,19
+CMP00007,ORD105547,CUST0031,2024-01-20,Poor packaging,Cartons crushed on arrival,Medium,Closed,7
+CMP00008,ORD101274,CUST1066,2024-01-24,Late delivery,Order arrived after the promised delivery date,Medium,Closed,14
+CMP00009,ORD103784,CUST0623,2024-01-25,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00010,ORD101717,CUST1151,2024-01-25,Quantity mismatch,Delivered quantity differs from the order,Low,Resolved,16
+CMP00011,ORD102756,CUST0827,2024-01-26,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,16
+CMP00012,ORD103858,CUST0220,2024-01-29,Missing items,Part of the order was not delivered,High,Closed,10
+CMP00013,ORD102541,CUST0908,2024-01-30,Poor packaging,Packaging was inadequate for the goods,Medium,Resolved,13
+CMP00014,ORD102811,CUST0408,2024-01-31,Late delivery,Order arrived after the promised delivery date,Low,Resolved,16
+CMP00015,ORD101702,CUST0814,2024-02-02,Wrong item,Received a different product than ordered,High,Resolved,14
+CMP00016,ORD102896,CUST0135,2024-02-02,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,17
+CMP00017,ORD102750,CUST0041,2024-02-03,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00018,ORD102733,CUST0047,2024-02-04,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,18
+CMP00019,ORD104657,CUST0820,2024-02-04,Damaged goods,Goods were damaged on arrival,High,Resolved,17
+CMP00020,ORD104236,CUST0091,2024-02-04,Poor packaging,Cartons crushed on arrival,Low,Resolved,6
+CMP00021,ORD101743,CUST0762,2024-02-04,Poor packaging,Cartons crushed on arrival,Medium,Closed,13
+CMP00022,ORD101094,CUST0956,2024-02-07,Poor packaging,Cartons crushed on arrival,Medium,Open,0
+CMP00023,ORD105223,CUST1018,2024-02-10,Damaged goods,Goods were damaged on arrival,High,Closed,7
+CMP00024,ORD103601,CUST1194,2024-02-10,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,9
+CMP00025,ORD104440,CUST0262,2024-02-13,Missing items,Part of the order was not delivered,High,Resolved,13
+CMP00026,ORD101378,CUST0631,2024-02-14,Billing issue,Discount not reflected on the invoice,Low,Resolved,9
+CMP00027,ORD100028,CUST0358,2024-02-15,Late delivery,Shipment delayed beyond the promised date,Medium,In Progress,0
+CMP00028,ORD100822,CUST1169,2024-02-17,Missing items,Shipment received with items missing,High,Resolved,14
+CMP00029,ORD102214,CUST0860,2024-02-17,Late delivery,Order arrived after the promised delivery date,Low,In Progress,0
+CMP00030,ORD103737,CUST0711,2024-02-21,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00031,ORD102006,CUST0693,2024-02-22,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00032,ORD101187,CUST0239,2024-02-22,Billing issue,Invoice amount or discount applied incorrectly,Low,Resolved,15
+CMP00033,ORD100505,CUST0982,2024-02-26,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,5
+CMP00034,ORD103486,CUST0540,2024-02-26,Damaged goods,Goods were damaged on arrival,High,Closed,16
+CMP00035,ORD105822,CUST0577,2024-02-27,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00036,ORD101301,CUST0043,2024-02-27,Poor packaging,Packaging was inadequate for the goods,Low,Resolved,21
+CMP00037,ORD103832,CUST1112,2024-02-28,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,5
+CMP00038,ORD104812,CUST0885,2024-02-28,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00039,ORD102639,CUST0747,2024-03-05,Quantity mismatch,Delivered quantity differs from the order,Medium,Closed,3
+CMP00040,ORD101189,CUST0868,2024-03-05,Wrong item,Item delivered does not match the order,High,Resolved,10
+CMP00041,ORD104791,CUST0092,2024-03-06,Missing items,Part of the order was not delivered,High,Resolved,11
+CMP00042,ORD105633,CUST0540,2024-03-07,Late delivery,Shipment delayed beyond the promised date,Low,In Progress,0
+CMP00043,ORD103603,CUST0062,2024-03-07,Billing issue,Invoice amount or discount applied incorrectly,Medium,Resolved,20
+CMP00044,ORD104591,CUST0805,2024-03-09,Late delivery,Order arrived after the promised delivery date,Medium,Closed,18
+CMP00045,ORD102206,CUST0858,2024-03-10,Billing issue,Invoice amount or discount applied incorrectly,Low,Resolved,13
+CMP00046,ORD102979,CUST0426,2024-03-10,Missing items,Shipment received with items missing,High,Resolved,4
+CMP00047,ORD103172,CUST0683,2024-03-11,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,10
+CMP00048,ORD105808,CUST0548,2024-03-11,Billing issue,Discount not reflected on the invoice,Low,In Progress,0
+CMP00049,ORD101518,CUST0554,2024-03-12,Damaged goods,Goods were damaged on arrival,High,Resolved,11
+CMP00050,ORD100723,CUST0850,2024-03-13,Late delivery,Order arrived after the promised delivery date,Low,Open,0
+CMP00051,ORD105269,CUST0324,2024-03-13,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,9
+CMP00052,ORD101064,CUST0537,2024-03-14,Missing items,Part of the order was not delivered,High,In Progress,0
+CMP00053,ORD102501,CUST0626,2024-03-14,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,11
+CMP00054,ORD102768,CUST1079,2024-03-18,Poor packaging,Cartons crushed on arrival,Medium,Open,0
+CMP00055,ORD105622,CUST1050,2024-03-18,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,5
+CMP00056,ORD105758,CUST0476,2024-03-20,Missing items,Part of the order was not delivered,High,Resolved,1
+CMP00057,ORD101597,CUST0047,2024-03-21,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,4
+CMP00058,ORD101417,CUST0740,2024-03-22,Late delivery,Order arrived after the promised delivery date,Medium,In Progress,0
+CMP00059,ORD101020,CUST0822,2024-03-24,Poor packaging,Packaging was inadequate for the goods,Medium,Open,0
+CMP00060,ORD105677,CUST0946,2024-03-24,Missing items,Part of the order was not delivered,High,In Progress,0
+CMP00061,ORD104997,CUST0694,2024-03-26,Wrong item,Item delivered does not match the order,High,In Progress,0
+CMP00062,ORD104356,CUST0747,2024-03-26,Late delivery,Order arrived after the promised delivery date,Medium,Open,0
+CMP00063,ORD100300,CUST1051,2024-03-26,Damaged goods,Goods were damaged on arrival,High,Closed,4
+CMP00064,ORD100282,CUST0644,2024-03-27,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00065,ORD104344,CUST0332,2024-03-27,Late delivery,Order arrived after the promised delivery date,Low,Closed,17
+CMP00066,ORD105663,CUST0906,2024-03-28,Damaged goods,Goods were damaged on arrival,High,Closed,6
+CMP00067,ORD104575,CUST0226,2024-03-29,Damaged goods,Goods were damaged on arrival,High,Resolved,13
+CMP00068,ORD101987,CUST0003,2024-03-30,Missing items,Shipment received with items missing,High,Closed,10
+CMP00069,ORD104213,CUST0670,2024-03-30,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00070,ORD101247,CUST0733,2024-03-31,Wrong item,Received a different product than ordered,High,Resolved,7
+CMP00071,ORD102510,CUST0468,2024-04-01,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,5
+CMP00072,ORD100391,CUST1090,2024-04-01,Late delivery,Order arrived after the promised delivery date,Medium,Closed,2
+CMP00073,ORD101581,CUST1088,2024-04-02,Billing issue,Discount not reflected on the invoice,Medium,In Progress,0
+CMP00074,ORD101466,CUST0015,2024-04-05,Missing items,Shipment received with items missing,High,In Progress,0
+CMP00075,ORD102805,CUST0056,2024-04-06,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,13
+CMP00076,ORD100135,CUST0912,2024-04-08,Wrong item,Received a different product than ordered,High,Open,0
+CMP00077,ORD101689,CUST0353,2024-04-08,Damaged goods,Packaging torn and items damaged in transit,High,Closed,11
+CMP00078,ORD103978,CUST0303,2024-04-10,Late delivery,Shipment delayed beyond the promised date,Low,Closed,8
+CMP00079,ORD104417,CUST0874,2024-04-15,Late delivery,Shipment delayed beyond the promised date,Medium,Open,0
+CMP00080,ORD102058,CUST1187,2024-04-17,Missing items,Part of the order was not delivered,High,Closed,5
+CMP00081,ORD104547,CUST0267,2024-04-18,Quantity mismatch,Short quantity received against invoice,Medium,Closed,14
+CMP00082,ORD100080,CUST0953,2024-04-18,Damaged goods,Goods were damaged on arrival,High,Closed,18
+CMP00083,ORD104221,CUST1059,2024-04-19,Quantity mismatch,Short quantity received against invoice,Medium,Resolved,21
+CMP00084,ORD104509,CUST1066,2024-04-19,Billing issue,Invoice amount or discount applied incorrectly,Medium,Open,0
+CMP00085,ORD100711,CUST0468,2024-04-21,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00086,ORD102961,CUST0836,2024-04-22,Quantity mismatch,Delivered quantity differs from the order,Low,Closed,2
+CMP00087,ORD100233,CUST1052,2024-04-23,Missing items,Part of the order was not delivered,High,Resolved,8
+CMP00088,ORD104754,CUST0971,2024-04-25,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,11
+CMP00089,ORD101846,CUST0298,2024-04-25,Billing issue,Invoice amount or discount applied incorrectly,Medium,Closed,18
+CMP00090,ORD100234,CUST0547,2024-04-26,Damaged goods,Goods were damaged on arrival,High,Resolved,19
+CMP00091,ORD101297,CUST0715,2024-04-26,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00092,ORD102939,CUST0477,2024-05-02,Damaged goods,Goods were damaged on arrival,High,Open,0
+CMP00093,ORD102993,CUST0058,2024-05-04,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,4
+CMP00094,ORD103800,CUST0578,2024-05-05,Damaged goods,Goods were damaged on arrival,High,Resolved,20
+CMP00095,ORD102341,CUST0024,2024-05-06,Missing items,Shipment received with items missing,High,Resolved,17
+CMP00096,ORD101027,CUST0384,2024-05-07,Missing items,Shipment received with items missing,High,In Progress,0
+CMP00097,ORD102201,CUST1141,2024-05-08,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,12
+CMP00098,ORD100837,CUST0313,2024-05-09,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,15
+CMP00099,ORD104171,CUST0800,2024-05-10,Poor packaging,Cartons crushed on arrival,Medium,Closed,3
+CMP00100,ORD104128,CUST0863,2024-05-11,Wrong item,Received a different product than ordered,High,In Progress,0
+CMP00101,ORD104795,CUST0464,2024-05-14,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,15
+CMP00102,ORD102710,CUST1140,2024-05-15,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,12
+CMP00103,ORD104319,CUST0537,2024-05-17,Wrong item,Item delivered does not match the order,High,Closed,10
+CMP00104,ORD104623,CUST0895,2024-05-19,Wrong item,Item delivered does not match the order,High,Closed,16
+CMP00105,ORD100668,CUST1111,2024-05-22,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,16
+CMP00106,ORD100807,CUST0685,2024-05-24,Late delivery,Order arrived after the promised delivery date,Medium,Closed,7
+CMP00107,ORD101406,CUST0076,2024-05-24,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,15
+CMP00108,ORD101442,CUST0833,2024-05-25,Damaged goods,Goods were damaged on arrival,High,Closed,21
+CMP00109,ORD101030,CUST0495,2024-05-25,Late delivery,Order arrived after the promised delivery date,Medium,Open,0
+CMP00110,ORD105117,CUST0890,2024-05-28,Missing items,Shipment received with items missing,High,Closed,10
+CMP00111,ORD103315,CUST0113,2024-05-29,Late delivery,Order arrived after the promised delivery date,Medium,Closed,17
+CMP00112,ORD102975,CUST0746,2024-05-31,Late delivery,Order arrived after the promised delivery date,Low,In Progress,0
+CMP00113,ORD105467,CUST0205,2024-06-03,Poor packaging,Cartons crushed on arrival,Low,Closed,6
+CMP00114,ORD104205,CUST0812,2024-06-03,Billing issue,Discount not reflected on the invoice,Medium,Resolved,8
+CMP00115,ORD104355,CUST0742,2024-06-04,Missing items,Part of the order was not delivered,High,Resolved,18
+CMP00116,ORD101455,CUST0998,2024-06-04,Missing items,Shipment received with items missing,High,Resolved,21
+CMP00117,ORD101982,CUST0298,2024-06-06,Wrong item,Item delivered does not match the order,High,Resolved,17
+CMP00118,ORD101425,CUST0258,2024-06-06,Wrong item,Item delivered does not match the order,High,Resolved,2
+CMP00119,ORD101273,CUST0115,2024-06-06,Damaged goods,Goods were damaged on arrival,High,Closed,9
+CMP00120,ORD103542,CUST0416,2024-06-07,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,9
+CMP00121,ORD101520,CUST0453,2024-06-09,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,11
+CMP00122,ORD102977,CUST0494,2024-06-11,Wrong item,Received a different product than ordered,High,Resolved,21
+CMP00123,ORD104578,CUST0414,2024-06-12,Late delivery,Shipment delayed beyond the promised date,Medium,Open,0
+CMP00124,ORD104357,CUST0278,2024-06-14,Quantity mismatch,Short quantity received against invoice,Medium,Open,0
+CMP00125,ORD103302,CUST0316,2024-06-15,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,14
+CMP00126,ORD104662,CUST0238,2024-06-16,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,2
+CMP00127,ORD101223,CUST0244,2024-06-17,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,11
+CMP00128,ORD105503,CUST0745,2024-06-18,Damaged goods,Goods were damaged on arrival,High,Resolved,14
+CMP00129,ORD103607,CUST1092,2024-06-20,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,5
+CMP00130,ORD103552,CUST1129,2024-06-20,Damaged goods,Packaging torn and items damaged in transit,High,Closed,18
+CMP00131,ORD105472,CUST1128,2024-06-23,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,11
+CMP00132,ORD104398,CUST0480,2024-06-23,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,13
+CMP00133,ORD105751,CUST0915,2024-06-23,Quantity mismatch,Short quantity received against invoice,Low,Closed,6
+CMP00134,ORD103684,CUST0297,2024-06-27,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,4
+CMP00135,ORD102001,CUST0545,2024-06-27,Damaged goods,Goods were damaged on arrival,High,Closed,6
+CMP00136,ORD103924,CUST0069,2024-07-02,Wrong item,Item delivered does not match the order,High,Resolved,13
+CMP00137,ORD101206,CUST0549,2024-07-02,Missing items,Part of the order was not delivered,High,Resolved,17
+CMP00138,ORD105130,CUST0403,2024-07-04,Damaged goods,Packaging torn and items damaged in transit,High,Closed,15
+CMP00139,ORD105274,CUST0635,2024-07-04,Quantity mismatch,Short quantity received against invoice,Medium,Resolved,18
+CMP00140,ORD101561,CUST0635,2024-07-05,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,4
+CMP00141,ORD104688,CUST0924,2024-07-07,Wrong item,Item delivered does not match the order,High,Closed,7
+CMP00142,ORD103768,CUST0771,2024-07-09,Wrong item,Received a different product than ordered,High,In Progress,0
+CMP00143,ORD103878,CUST0018,2024-07-12,Late delivery,Order arrived after the promised delivery date,Low,Resolved,18
+CMP00144,ORD102062,CUST0935,2024-07-13,Damaged goods,Goods were damaged on arrival,High,Resolved,1
+CMP00145,ORD100898,CUST0367,2024-07-14,Quantity mismatch,Short quantity received against invoice,Low,Resolved,17
+CMP00146,ORD101938,CUST0603,2024-07-16,Poor packaging,Packaging was inadequate for the goods,Medium,Closed,11
+CMP00147,ORD102921,CUST0831,2024-07-16,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,15
+CMP00148,ORD100202,CUST0609,2024-07-17,Late delivery,Shipment delayed beyond the promised date,Low,Closed,8
+CMP00149,ORD102665,CUST0495,2024-07-18,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00150,ORD104788,CUST1026,2024-07-22,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00151,ORD101668,CUST0853,2024-07-24,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,19
+CMP00152,ORD102849,CUST0515,2024-07-25,Quantity mismatch,Delivered quantity differs from the order,Medium,In Progress,0
+CMP00153,ORD101446,CUST0899,2024-07-31,Quantity mismatch,Delivered quantity differs from the order,Medium,Open,0
+CMP00154,ORD101606,CUST0717,2024-07-31,Missing items,Part of the order was not delivered,High,Open,0
+CMP00155,ORD105564,CUST1002,2024-08-06,Damaged goods,Packaging torn and items damaged in transit,High,Closed,18
+CMP00156,ORD100385,CUST0153,2024-08-09,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00157,ORD103907,CUST0261,2024-08-15,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,20
+CMP00158,ORD103656,CUST0480,2024-08-19,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00159,ORD103834,CUST1112,2024-08-21,Missing items,Part of the order was not delivered,High,Resolved,5
+CMP00160,ORD102441,CUST0586,2024-08-22,Damaged goods,Goods were damaged on arrival,High,Closed,11
+CMP00161,ORD103200,CUST0366,2024-08-23,Missing items,Part of the order was not delivered,High,Closed,6
+CMP00162,ORD101212,CUST0842,2024-08-28,Damaged goods,Goods were damaged on arrival,High,Resolved,9
+CMP00163,ORD104951,CUST0995,2024-08-31,Missing items,Part of the order was not delivered,High,Open,0
+CMP00164,ORD105850,CUST1111,2024-09-01,Late delivery,Order arrived after the promised delivery date,Low,In Progress,0
+CMP00165,ORD105392,CUST0409,2024-09-02,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,9
+CMP00166,ORD101708,CUST0847,2024-09-03,Quantity mismatch,Short quantity received against invoice,Medium,Closed,8
+CMP00167,ORD105668,CUST0886,2024-09-04,Wrong item,Item delivered does not match the order,High,Resolved,18
+CMP00168,ORD103424,CUST0965,2024-09-04,Late delivery,Order arrived after the promised delivery date,Medium,Open,0
+CMP00169,ORD103795,CUST0029,2024-09-05,Late delivery,Shipment delayed beyond the promised date,Medium,In Progress,0
+CMP00170,ORD101402,CUST0726,2024-09-05,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,11
+CMP00171,ORD100427,CUST0561,2024-09-09,Missing items,Shipment received with items missing,High,Resolved,11
+CMP00172,ORD102166,CUST0714,2024-09-09,Late delivery,Shipment delayed beyond the promised date,Low,Open,0
+CMP00173,ORD105966,CUST1080,2024-09-12,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,12
+CMP00174,ORD103257,CUST1015,2024-09-12,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,16
+CMP00175,ORD100414,CUST0397,2024-09-15,Quantity mismatch,Short quantity received against invoice,Medium,In Progress,0
+CMP00176,ORD103069,CUST0749,2024-09-17,Damaged goods,Goods were damaged on arrival,High,Open,0
+CMP00177,ORD102925,CUST0747,2024-09-18,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,12
+CMP00178,ORD104826,CUST0965,2024-09-22,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00179,ORD105329,CUST1076,2024-09-23,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,12
+CMP00180,ORD101475,CUST0379,2024-09-23,Quantity mismatch,Delivered quantity differs from the order,Medium,Closed,13
+CMP00181,ORD104556,CUST0379,2024-09-23,Damaged goods,Goods were damaged on arrival,High,Closed,17
+CMP00182,ORD104771,CUST0818,2024-09-26,Late delivery,Order arrived after the promised delivery date,Low,Closed,5
+CMP00183,ORD105046,CUST0340,2024-09-26,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,2
+CMP00184,ORD100848,CUST1089,2024-09-26,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00185,ORD102436,CUST0665,2024-09-28,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00186,ORD103285,CUST0660,2024-09-29,Late delivery,Order arrived after the promised delivery date,Low,Resolved,17
+CMP00187,ORD102867,CUST0200,2024-09-30,Damaged goods,Packaging torn and items damaged in transit,High,Closed,15
+CMP00188,ORD103934,CUST0378,2024-09-30,Damaged goods,Packaging torn and items damaged in transit,High,Closed,7
+CMP00189,ORD101218,CUST0372,2024-10-02,Wrong item,Received a different product than ordered,High,Open,0
+CMP00190,ORD102314,CUST0906,2024-10-03,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,16
+CMP00191,ORD105450,CUST0338,2024-10-04,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,10
+CMP00192,ORD104322,CUST0188,2024-10-05,Quantity mismatch,Delivered quantity differs from the order,Low,Resolved,4
+CMP00193,ORD104628,CUST0422,2024-10-06,Missing items,Shipment received with items missing,High,Resolved,19
+CMP00194,ORD102083,CUST0822,2024-10-09,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,16
+CMP00195,ORD104931,CUST1094,2024-10-10,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00196,ORD100721,CUST1153,2024-10-10,Wrong item,Received a different product than ordered,High,Resolved,16
+CMP00197,ORD105342,CUST1011,2024-10-11,Billing issue,Discount not reflected on the invoice,Low,Resolved,2
+CMP00198,ORD101508,CUST0037,2024-10-14,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,4
+CMP00199,ORD101451,CUST0046,2024-10-17,Damaged goods,Goods were damaged on arrival,High,Resolved,16
+CMP00200,ORD104512,CUST0448,2024-10-19,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,10
+CMP00201,ORD104988,CUST0481,2024-10-22,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,1
+CMP00202,ORD105458,CUST1051,2024-10-24,Damaged goods,Goods were damaged on arrival,High,Closed,17
+CMP00203,ORD102873,CUST0207,2024-10-24,Damaged goods,Goods were damaged on arrival,High,Closed,18
+CMP00204,ORD102793,CUST0826,2024-10-26,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,17
+CMP00205,ORD101659,CUST0574,2024-10-27,Missing items,Part of the order was not delivered,High,Resolved,13
+CMP00206,ORD102730,CUST0133,2024-10-29,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,21
+CMP00207,ORD105345,CUST0815,2024-10-31,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,4
+CMP00208,ORD101974,CUST1009,2024-11-01,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,16
+CMP00209,ORD102933,CUST0873,2024-11-02,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,19
+CMP00210,ORD104212,CUST0831,2024-11-06,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00211,ORD100835,CUST0532,2024-11-07,Poor packaging,Packaging was inadequate for the goods,Medium,Closed,19
+CMP00212,ORD102982,CUST0900,2024-11-08,Damaged goods,Goods were damaged on arrival,High,Resolved,11
+CMP00213,ORD105767,CUST0813,2024-11-09,Billing issue,Invoice amount or discount applied incorrectly,Low,Resolved,21
+CMP00214,ORD104551,CUST1082,2024-11-09,Missing items,Shipment received with items missing,High,Open,0
+CMP00215,ORD102478,CUST1163,2024-11-13,Late delivery,Order arrived after the promised delivery date,Medium,Closed,1
+CMP00216,ORD104125,CUST0672,2024-11-14,Late delivery,Shipment delayed beyond the promised date,Low,In Progress,0
+CMP00217,ORD100643,CUST0523,2024-11-15,Quantity mismatch,Delivered quantity differs from the order,Medium,Resolved,16
+CMP00218,ORD105295,CUST0537,2024-11-16,Late delivery,Order arrived after the promised delivery date,Low,In Progress,0
+CMP00219,ORD102887,CUST0980,2024-11-17,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,20
+CMP00220,ORD101476,CUST0864,2024-11-18,Late delivery,Order arrived after the promised delivery date,Low,Closed,2
+CMP00221,ORD100047,CUST0395,2024-11-22,Wrong item,Item delivered does not match the order,High,Closed,3
+CMP00222,ORD101011,CUST0648,2024-11-22,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,5
+CMP00223,ORD102964,CUST0280,2024-11-23,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,2
+CMP00224,ORD103891,CUST0025,2024-11-23,Damaged goods,Goods were damaged on arrival,High,Open,0
+CMP00225,ORD102829,CUST0456,2024-11-26,Late delivery,Order arrived after the promised delivery date,Medium,Open,0
+CMP00226,ORD104715,CUST1166,2024-11-27,Wrong item,Item delivered does not match the order,High,Resolved,9
+CMP00227,ORD101691,CUST0980,2024-11-27,Damaged goods,Packaging torn and items damaged in transit,High,Closed,16
+CMP00228,ORD100816,CUST0074,2024-11-28,Wrong item,Received a different product than ordered,High,Resolved,10
+CMP00229,ORD102749,CUST0167,2024-11-29,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,10
+CMP00230,ORD103830,CUST0896,2024-12-02,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00231,ORD103344,CUST0573,2024-12-04,Wrong item,Received a different product than ordered,High,In Progress,0
+CMP00232,ORD100346,CUST0787,2024-12-04,Late delivery,Order arrived after the promised delivery date,Medium,Closed,6
+CMP00233,ORD104231,CUST0654,2024-12-14,Missing items,Part of the order was not delivered,High,Resolved,21
+CMP00234,ORD104667,CUST0354,2024-12-15,Damaged goods,Goods were damaged on arrival,High,Closed,15
+CMP00235,ORD102386,CUST1177,2024-12-15,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,20
+CMP00236,ORD104158,CUST0602,2024-12-16,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,19
+CMP00237,ORD101121,CUST0090,2024-12-16,Damaged goods,Goods were damaged on arrival,High,Resolved,16
+CMP00238,ORD105189,CUST0424,2024-12-18,Billing issue,Invoice amount or discount applied incorrectly,Low,Resolved,1
+CMP00239,ORD102190,CUST0778,2024-12-21,Missing items,Part of the order was not delivered,High,Resolved,9
+CMP00240,ORD100349,CUST1089,2024-12-22,Late delivery,Order arrived after the promised delivery date,Medium,Open,0
+CMP00241,ORD104796,CUST0361,2024-12-25,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,17
+CMP00242,ORD104400,CUST0307,2024-12-26,Billing issue,Invoice amount or discount applied incorrectly,Low,Closed,13
+CMP00243,ORD102497,CUST0307,2024-12-26,Damaged goods,Packaging torn and items damaged in transit,High,Closed,19
+CMP00244,ORD103096,CUST0556,2024-12-30,Late delivery,Shipment delayed beyond the promised date,Medium,In Progress,0
+CMP00245,ORD105992,CUST0011,2024-12-31,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00246,ORD103008,CUST0333,2024-12-31,Late delivery,Shipment delayed beyond the promised date,Low,Closed,12
+CMP00247,ORD105036,CUST0051,2024-12-31,Late delivery,Order arrived after the promised delivery date,Low,Open,0
+CMP00248,ORD105699,CUST0684,2025-01-01,Late delivery,Order arrived after the promised delivery date,Medium,Open,0
+CMP00249,ORD102578,CUST0269,2025-01-03,Poor packaging,Packaging was inadequate for the goods,Medium,Open,0
+CMP00250,ORD101669,CUST1071,2025-01-03,Wrong item,Item delivered does not match the order,High,Resolved,11
+CMP00251,ORD104174,CUST0249,2025-01-06,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,1
+CMP00252,ORD100075,CUST0351,2025-01-06,Billing issue,Invoice amount or discount applied incorrectly,Low,Resolved,11
+CMP00253,ORD101009,CUST0833,2025-01-13,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,4
+CMP00254,ORD100666,CUST0543,2025-01-13,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,17
+CMP00255,ORD100328,CUST0193,2025-01-13,Missing items,Part of the order was not delivered,High,In Progress,0
+CMP00256,ORD102107,CUST1129,2025-01-14,Quantity mismatch,Short quantity received against invoice,Medium,Resolved,6
+CMP00257,ORD103431,CUST0698,2025-01-14,Damaged goods,Goods were damaged on arrival,High,Closed,15
+CMP00258,ORD100094,CUST0924,2025-01-16,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00259,ORD100274,CUST0548,2025-01-16,Damaged goods,Goods were damaged on arrival,High,Resolved,17
+CMP00260,ORD101240,CUST1074,2025-01-16,Poor packaging,Packaging was inadequate for the goods,Medium,Resolved,13
+CMP00261,ORD104114,CUST0578,2025-01-16,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00262,ORD101779,CUST1028,2025-01-20,Late delivery,Shipment delayed beyond the promised date,Medium,In Progress,0
+CMP00263,ORD104977,CUST1046,2025-01-21,Late delivery,Order arrived after the promised delivery date,Low,Resolved,8
+CMP00264,ORD100540,CUST0345,2025-01-22,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,21
+CMP00265,ORD104602,CUST0202,2025-01-23,Wrong item,Received a different product than ordered,High,Closed,21
+CMP00266,ORD100644,CUST0184,2025-01-23,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,20
+CMP00267,ORD102309,CUST0291,2025-01-23,Late delivery,Order arrived after the promised delivery date,Medium,Closed,3
+CMP00268,ORD100960,CUST0989,2025-01-25,Missing items,Shipment received with items missing,High,Closed,17
+CMP00269,ORD100311,CUST0157,2025-01-26,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,20
+CMP00270,ORD104380,CUST0175,2025-02-03,Missing items,Shipment received with items missing,High,Resolved,13
+CMP00271,ORD101355,CUST0745,2025-02-04,Late delivery,Order arrived after the promised delivery date,Medium,In Progress,0
+CMP00272,ORD103289,CUST0321,2025-02-04,Wrong item,Item delivered does not match the order,High,Open,0
+CMP00273,ORD102118,CUST0394,2025-02-04,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,14
+CMP00274,ORD102281,CUST0739,2025-02-08,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00275,ORD101022,CUST0297,2025-02-08,Quantity mismatch,Delivered quantity differs from the order,Medium,In Progress,0
+CMP00276,ORD104661,CUST0536,2025-02-13,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00277,ORD101783,CUST0248,2025-02-19,Late delivery,Order arrived after the promised delivery date,Low,Resolved,11
+CMP00278,ORD100987,CUST0449,2025-02-21,Damaged goods,Packaging torn and items damaged in transit,High,Closed,15
+CMP00279,ORD105081,CUST0549,2025-02-22,Damaged goods,Goods were damaged on arrival,High,Closed,15
+CMP00280,ORD101056,CUST0022,2025-02-22,Late delivery,Order arrived after the promised delivery date,Medium,In Progress,0
+CMP00281,ORD105165,CUST0976,2025-02-23,Poor packaging,Packaging was inadequate for the goods,Medium,Closed,15
+CMP00282,ORD101988,CUST0731,2025-02-23,Missing items,Part of the order was not delivered,High,Open,0
+CMP00283,ORD103705,CUST1003,2025-02-23,Late delivery,Order arrived after the promised delivery date,Low,Resolved,4
+CMP00284,ORD102282,CUST0980,2025-02-27,Damaged goods,Goods were damaged on arrival,High,Closed,3
+CMP00285,ORD103030,CUST1200,2025-02-27,Damaged goods,Goods were damaged on arrival,High,Resolved,1
+CMP00286,ORD101836,CUST0084,2025-02-27,Wrong item,Received a different product than ordered,High,Closed,19
+CMP00287,ORD102339,CUST0677,2025-02-27,Damaged goods,Goods were damaged on arrival,High,Closed,6
+CMP00288,ORD102170,CUST0745,2025-03-02,Billing issue,Invoice amount or discount applied incorrectly,Medium,Resolved,6
+CMP00289,ORD101447,CUST0084,2025-03-02,Wrong item,Received a different product than ordered,High,Open,0
+CMP00290,ORD101179,CUST0867,2025-03-04,Damaged goods,Goods were damaged on arrival,High,Closed,6
+CMP00291,ORD100964,CUST0975,2025-03-04,Damaged goods,Goods were damaged on arrival,High,Open,0
+CMP00292,ORD103543,CUST0436,2025-03-04,Missing items,Shipment received with items missing,High,Open,0
+CMP00293,ORD100720,CUST0139,2025-03-05,Billing issue,Discount not reflected on the invoice,Medium,Open,0
+CMP00294,ORD100051,CUST0415,2025-03-05,Wrong item,Received a different product than ordered,High,Closed,7
+CMP00295,ORD101604,CUST0197,2025-03-06,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,9
+CMP00296,ORD105008,CUST0135,2025-03-10,Missing items,Part of the order was not delivered,High,Closed,21
+CMP00297,ORD102554,CUST0365,2025-03-12,Late delivery,Order arrived after the promised delivery date,Medium,Open,0
+CMP00298,ORD105418,CUST1091,2025-03-17,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,1
+CMP00299,ORD100993,CUST0970,2025-03-19,Damaged goods,Goods were damaged on arrival,High,Closed,3
+CMP00300,ORD100046,CUST0094,2025-03-20,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,9
+CMP00301,ORD102503,CUST0633,2025-03-20,Poor packaging,Cartons crushed on arrival,Medium,Resolved,19
+CMP00302,ORD103228,CUST0324,2025-03-21,Missing items,Shipment received with items missing,High,Resolved,20
+CMP00303,ORD100356,CUST0199,2025-03-22,Wrong item,Received a different product than ordered,High,Closed,5
+CMP00304,ORD104504,CUST0811,2025-03-22,Damaged goods,Goods were damaged on arrival,High,Resolved,19
+CMP00305,ORD103186,CUST0413,2025-03-26,Damaged goods,Goods were damaged on arrival,High,Open,0
+CMP00306,ORD100521,CUST0973,2025-03-26,Late delivery,Order arrived after the promised delivery date,Low,Closed,5
+CMP00307,ORD103645,CUST0084,2025-03-26,Late delivery,Order arrived after the promised delivery date,Medium,Closed,17
+CMP00308,ORD102124,CUST0062,2025-03-27,Damaged goods,Packaging torn and items damaged in transit,High,Closed,21
+CMP00309,ORD101071,CUST1032,2025-03-30,Poor packaging,Cartons crushed on arrival,Medium,In Progress,0
+CMP00310,ORD102002,CUST0797,2025-03-31,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00311,ORD105614,CUST0420,2025-04-02,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,8
+CMP00312,ORD104817,CUST0643,2025-04-08,Wrong item,Item delivered does not match the order,High,Resolved,13
+CMP00313,ORD102740,CUST0984,2025-04-09,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,20
+CMP00314,ORD100313,CUST0990,2025-04-09,Wrong item,Received a different product than ordered,High,Closed,12
+CMP00315,ORD105890,CUST0522,2025-04-11,Poor packaging,Packaging was inadequate for the goods,Medium,Resolved,10
+CMP00316,ORD105781,CUST1143,2025-04-11,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00317,ORD104773,CUST0940,2025-04-12,Damaged goods,Goods were damaged on arrival,High,Closed,9
+CMP00318,ORD103456,CUST0549,2025-04-13,Wrong item,Item delivered does not match the order,High,Closed,1
+CMP00319,ORD104874,CUST0883,2025-04-13,Damaged goods,Packaging torn and items damaged in transit,High,Closed,14
+CMP00320,ORD103043,CUST0372,2025-04-20,Billing issue,Invoice amount or discount applied incorrectly,Medium,Resolved,15
+CMP00321,ORD103044,CUST0765,2025-04-21,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,15
+CMP00322,ORD101946,CUST0023,2025-04-22,Missing items,Part of the order was not delivered,High,Open,0
+CMP00323,ORD104433,CUST0452,2025-04-23,Wrong item,Item delivered does not match the order,High,Resolved,4
+CMP00324,ORD100817,CUST0500,2025-04-24,Billing issue,Invoice amount or discount applied incorrectly,Medium,Resolved,4
+CMP00325,ORD101408,CUST0964,2025-05-01,Late delivery,Order arrived after the promised delivery date,Medium,Open,0
+CMP00326,ORD103245,CUST0504,2025-05-02,Missing items,Part of the order was not delivered,High,In Progress,0
+CMP00327,ORD103517,CUST0348,2025-05-04,Quantity mismatch,Short quantity received against invoice,Medium,Open,0
+CMP00328,ORD102236,CUST0354,2025-05-04,Damaged goods,Packaging torn and items damaged in transit,High,Closed,8
+CMP00329,ORD103562,CUST0751,2025-05-04,Late delivery,Order arrived after the promised delivery date,Medium,In Progress,0
+CMP00330,ORD105358,CUST1006,2025-05-04,Billing issue,Discount not reflected on the invoice,Low,Resolved,3
+CMP00331,ORD101398,CUST0301,2025-05-07,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,12
+CMP00332,ORD102515,CUST1057,2025-05-17,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,8
+CMP00333,ORD101160,CUST0198,2025-05-18,Damaged goods,Goods were damaged on arrival,High,Closed,20
+CMP00334,ORD103745,CUST0800,2025-05-21,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,20
+CMP00335,ORD105688,CUST0436,2025-05-21,Damaged goods,Packaging torn and items damaged in transit,High,Closed,13
+CMP00336,ORD103075,CUST0598,2025-05-25,Poor packaging,Cartons crushed on arrival,Low,Closed,2
+CMP00337,ORD102628,CUST0790,2025-05-28,Damaged goods,Goods were damaged on arrival,High,Resolved,20
+CMP00338,ORD102583,CUST0100,2025-05-30,Damaged goods,Goods were damaged on arrival,High,Resolved,5
+CMP00339,ORD103327,CUST1088,2025-05-30,Missing items,Shipment received with items missing,High,Resolved,3
+CMP00340,ORD102045,CUST1188,2025-05-30,Wrong item,Item delivered does not match the order,High,Closed,12
+CMP00341,ORD103109,CUST0696,2025-05-31,Late delivery,Order arrived after the promised delivery date,Medium,Closed,15
+CMP00342,ORD103252,CUST0603,2025-06-03,Damaged goods,Packaging torn and items damaged in transit,High,Open,0
+CMP00343,ORD105827,CUST0107,2025-06-03,Damaged goods,Goods were damaged on arrival,High,Resolved,18
+CMP00344,ORD103048,CUST0315,2025-06-03,Damaged goods,Packaging torn and items damaged in transit,High,Closed,9
+CMP00345,ORD100240,CUST0468,2025-06-05,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,5
+CMP00346,ORD102136,CUST1074,2025-06-06,Wrong item,Received a different product than ordered,High,Closed,11
+CMP00347,ORD105388,CUST0334,2025-06-12,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00348,ORD104766,CUST0285,2025-06-12,Damaged goods,Packaging torn and items damaged in transit,High,Closed,21
+CMP00349,ORD104011,CUST0776,2025-06-13,Quantity mismatch,Delivered quantity differs from the order,Medium,Resolved,14
+CMP00350,ORD105536,CUST0333,2025-06-13,Damaged goods,Packaging torn and items damaged in transit,High,Closed,4
+CMP00351,ORD101703,CUST0055,2025-06-17,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,9
+CMP00352,ORD100679,CUST0992,2025-06-17,Wrong item,Received a different product than ordered,High,Resolved,20
+CMP00353,ORD102483,CUST0645,2025-06-18,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,12
+CMP00354,ORD102119,CUST0047,2025-06-20,Wrong item,Item delivered does not match the order,High,Closed,8
+CMP00355,ORD100508,CUST0519,2025-06-20,Late delivery,Shipment delayed beyond the promised date,Medium,Closed,14
+CMP00356,ORD101775,CUST0879,2025-06-22,Damaged goods,Packaging torn and items damaged in transit,High,Closed,18
+CMP00357,ORD105761,CUST1049,2025-06-22,Damaged goods,Goods were damaged on arrival,High,Resolved,5
+CMP00358,ORD105393,CUST0754,2025-06-24,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,1
+CMP00359,ORD100031,CUST0686,2025-06-24,Quantity mismatch,Delivered quantity differs from the order,Low,In Progress,0
+CMP00360,ORD102461,CUST1197,2025-06-30,Missing items,Part of the order was not delivered,High,Resolved,8
+CMP00361,ORD104102,CUST0772,2025-07-01,Quantity mismatch,Delivered quantity differs from the order,Low,Closed,3
+CMP00362,ORD103012,CUST0730,2025-07-03,Quantity mismatch,Delivered quantity differs from the order,Medium,Resolved,19
+CMP00363,ORD101249,CUST0259,2025-07-03,Late delivery,Order arrived after the promised delivery date,Low,In Progress,0
+CMP00364,ORD102761,CUST1140,2025-07-04,Damaged goods,Goods were damaged on arrival,High,Resolved,9
+CMP00365,ORD103568,CUST0639,2025-07-05,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,9
+CMP00366,ORD103846,CUST0313,2025-07-05,Wrong item,Received a different product than ordered,High,Resolved,20
+CMP00367,ORD102449,CUST0993,2025-07-06,Late delivery,Order arrived after the promised delivery date,Medium,Closed,15
+CMP00368,ORD103148,CUST0879,2025-07-07,Late delivery,Shipment delayed beyond the promised date,Medium,In Progress,0
+CMP00369,ORD103437,CUST0342,2025-07-08,Late delivery,Order arrived after the promised delivery date,Medium,Closed,7
+CMP00370,ORD102615,CUST0640,2025-07-09,Wrong item,Received a different product than ordered,High,Closed,12
+CMP00371,ORD103360,CUST0710,2025-07-10,Billing issue,Discount not reflected on the invoice,Medium,Closed,5
+CMP00372,ORD105355,CUST0558,2025-07-10,Wrong item,Received a different product than ordered,High,Closed,1
+CMP00373,ORD104570,CUST0990,2025-07-12,Missing items,Shipment received with items missing,High,In Progress,0
+CMP00374,ORD102914,CUST0431,2025-07-16,Missing items,Part of the order was not delivered,High,In Progress,0
+CMP00375,ORD100337,CUST0592,2025-07-19,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00376,ORD103128,CUST0905,2025-07-23,Quantity mismatch,Delivered quantity differs from the order,Medium,In Progress,0
+CMP00377,ORD105681,CUST0742,2025-07-28,Poor packaging,Cartons crushed on arrival,Medium,Closed,12
+CMP00378,ORD102470,CUST1001,2025-07-28,Damaged goods,Goods were damaged on arrival,High,Resolved,17
+CMP00379,ORD102182,CUST1197,2025-07-30,Quantity mismatch,Short quantity received against invoice,Medium,Open,0
+CMP00380,ORD100914,CUST0058,2025-07-30,Damaged goods,Goods were damaged on arrival,High,Closed,10
+CMP00381,ORD102779,CUST0380,2025-08-02,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00382,ORD102940,CUST0208,2025-08-02,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,1
+CMP00383,ORD103581,CUST0688,2025-08-03,Damaged goods,Goods were damaged on arrival,High,Closed,4
+CMP00384,ORD104202,CUST0847,2025-08-03,Poor packaging,Packaging was inadequate for the goods,Low,Resolved,4
+CMP00385,ORD103918,CUST0350,2025-08-03,Late delivery,Order arrived after the promised delivery date,Low,Resolved,1
+CMP00386,ORD101006,CUST1121,2025-08-04,Wrong item,Received a different product than ordered,High,Resolved,20
+CMP00387,ORD102582,CUST0568,2025-08-05,Poor packaging,Cartons crushed on arrival,Medium,Resolved,19
+CMP00388,ORD102949,CUST0529,2025-08-08,Billing issue,Invoice amount or discount applied incorrectly,Low,Resolved,2
+CMP00389,ORD102871,CUST0966,2025-08-09,Billing issue,Invoice amount or discount applied incorrectly,Medium,In Progress,0
+CMP00390,ORD104975,CUST0893,2025-08-11,Billing issue,Invoice amount or discount applied incorrectly,Low,Resolved,20
+CMP00391,ORD101629,CUST0758,2025-08-13,Wrong item,Item delivered does not match the order,High,Closed,10
+CMP00392,ORD103212,CUST0171,2025-08-17,Late delivery,Shipment delayed beyond the promised date,Low,In Progress,0
+CMP00393,ORD102335,CUST0353,2025-08-22,Missing items,Shipment received with items missing,High,Closed,20
+CMP00394,ORD101505,CUST0971,2025-08-26,Missing items,Part of the order was not delivered,High,Resolved,20
+CMP00395,ORD104998,CUST0612,2025-08-28,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,19
+CMP00396,ORD104130,CUST0107,2025-08-29,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,20
+CMP00397,ORD102391,CUST0984,2025-08-30,Damaged goods,Goods were damaged on arrival,High,In Progress,0
+CMP00398,ORD100576,CUST0084,2025-09-03,Late delivery,Shipment delayed beyond the promised date,Medium,In Progress,0
+CMP00399,ORD100192,CUST0162,2025-09-04,Damaged goods,Goods were damaged on arrival,High,Resolved,1
+CMP00400,ORD105671,CUST0573,2025-09-06,Wrong item,Item delivered does not match the order,High,Resolved,21
+CMP00401,ORD100732,CUST1190,2025-09-06,Poor packaging,Cartons crushed on arrival,Low,In Progress,0
+CMP00402,ORD104323,CUST1050,2025-09-06,Missing items,Part of the order was not delivered,High,Resolved,4
+CMP00403,ORD104193,CUST0574,2025-09-08,Wrong item,Item delivered does not match the order,High,Open,0
+CMP00404,ORD100119,CUST0970,2025-09-16,Quantity mismatch,Delivered quantity differs from the order,Medium,Closed,3
+CMP00405,ORD105802,CUST0116,2025-09-18,Quantity mismatch,Delivered quantity differs from the order,Medium,Closed,18
+CMP00406,ORD104421,CUST0796,2025-09-18,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,1
+CMP00407,ORD102162,CUST0030,2025-09-18,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,8
+CMP00408,ORD103932,CUST0529,2025-09-19,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,8
+CMP00409,ORD105712,CUST0453,2025-09-21,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,20
+CMP00410,ORD102150,CUST0385,2025-09-22,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,7
+CMP00411,ORD103373,CUST0419,2025-09-23,Missing items,Shipment received with items missing,High,In Progress,0
+CMP00412,ORD104439,CUST0641,2025-09-23,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,17
+CMP00413,ORD103949,CUST0612,2025-09-23,Quantity mismatch,Short quantity received against invoice,Low,In Progress,0
+CMP00414,ORD105218,CUST0009,2025-09-24,Damaged goods,Goods were damaged on arrival,High,Resolved,5
+CMP00415,ORD100193,CUST0695,2025-09-26,Damaged goods,Goods were damaged on arrival,High,Closed,14
+CMP00416,ORD104565,CUST0350,2025-09-27,Wrong item,Received a different product than ordered,High,In Progress,0
+CMP00417,ORD105534,CUST0655,2025-09-27,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00418,ORD102126,CUST0092,2025-09-28,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,10
+CMP00419,ORD102907,CUST0866,2025-10-03,Poor packaging,Packaging was inadequate for the goods,Low,Resolved,19
+CMP00420,ORD102091,CUST0738,2025-10-05,Wrong item,Item delivered does not match the order,High,In Progress,0
+CMP00421,ORD100841,CUST0481,2025-10-07,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,6
+CMP00422,ORD105173,CUST0973,2025-10-08,Late delivery,Shipment delayed beyond the promised date,Medium,Resolved,14
+CMP00423,ORD105104,CUST0084,2025-10-11,Wrong item,Received a different product than ordered,High,In Progress,0
+CMP00424,ORD104885,CUST0504,2025-10-11,Missing items,Shipment received with items missing,High,In Progress,0
+CMP00425,ORD105283,CUST0607,2025-10-11,Damaged goods,Goods were damaged on arrival,High,Closed,16
+CMP00426,ORD102103,CUST0031,2025-10-13,Late delivery,Order arrived after the promised delivery date,Low,Resolved,7
+CMP00427,ORD105623,CUST0462,2025-10-15,Wrong item,Item delivered does not match the order,High,Resolved,12
+CMP00428,ORD104094,CUST0244,2025-10-17,Wrong item,Received a different product than ordered,High,Closed,6
+CMP00429,ORD103699,CUST1183,2025-10-25,Damaged goods,Packaging torn and items damaged in transit,High,Closed,16
+CMP00430,ORD104442,CUST1074,2025-10-25,Late delivery,Shipment delayed beyond the promised date,Low,Open,0
+CMP00431,ORD102916,CUST0403,2025-10-25,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00432,ORD101115,CUST0800,2025-10-26,Missing items,Shipment received with items missing,High,Resolved,21
+CMP00433,ORD105291,CUST0523,2025-10-26,Damaged goods,Packaging torn and items damaged in transit,High,In Progress,0
+CMP00434,ORD101069,CUST0247,2025-10-26,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,13
+CMP00435,ORD105703,CUST1016,2025-10-27,Late delivery,Shipment delayed beyond the promised date,Low,Resolved,3
+CMP00436,ORD100851,CUST0148,2025-10-29,Billing issue,Discount not reflected on the invoice,Medium,Closed,3
+CMP00437,ORD100531,CUST0390,2025-10-29,Late delivery,Order arrived after the promised delivery date,Medium,Resolved,3
+CMP00438,ORD100617,CUST0202,2025-10-31,Missing items,Part of the order was not delivered,High,Closed,2
+CMP00439,ORD101128,CUST0616,2025-10-31,Late delivery,Shipment delayed beyond the promised date,Medium,In Progress,0
+CMP00440,ORD100990,CUST0181,2025-11-01,Damaged goods,Goods were damaged on arrival,High,Resolved,13
+CMP00441,ORD100856,CUST0416,2025-11-03,Missing items,Part of the order was not delivered,High,Resolved,11
+CMP00442,ORD101192,CUST1194,2025-11-05,Quantity mismatch,Short quantity received against invoice,Medium,Resolved,18
+CMP00443,ORD100738,CUST0222,2025-11-05,Poor packaging,Cartons crushed on arrival,Medium,Closed,21
+CMP00444,ORD101523,CUST0855,2025-11-07,Late delivery,Order arrived after the promised delivery date,Low,Resolved,20
+CMP00445,ORD102378,CUST0671,2025-11-12,Late delivery,Shipment delayed beyond the promised date,Low,Closed,3
+CMP00446,ORD103915,CUST0267,2025-11-14,Billing issue,Invoice amount or discount applied incorrectly,Medium,In Progress,0
+CMP00447,ORD105594,CUST0933,2025-12-01,Wrong item,Item delivered does not match the order,High,Resolved,7
+CMP00448,ORD100286,CUST0218,2025-12-04,Damaged goods,Packaging torn and items damaged in transit,High,Resolved,8
+CMP00449,ORD102773,CUST1114,2025-12-27,Damaged goods,Goods were damaged on arrival,High,Open,0
+CMP00450,ORD103524,CUST0027,2025-12-30,Wrong item,Item delivered does not match the order,High,Closed,15

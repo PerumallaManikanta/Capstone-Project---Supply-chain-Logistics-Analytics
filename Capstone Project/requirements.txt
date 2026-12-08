@@ -1,0 +1,7 @@
+pandas
+SQLAlchemy
+PyMySQL
+streamlit
+matplotlib
+seaborn
+openpyxl

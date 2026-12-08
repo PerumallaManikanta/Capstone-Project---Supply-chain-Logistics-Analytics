@@ -1,0 +1,301 @@
+﻿product_id,product_name,category,supplier_id,unit_price,weight_kg,uom,is_perishable
+P00001,Shampoo A,Fmcg,SUP0116,3514.27,1.84,Pcs,Yes
+P00002,Circuit Board Lite,Electronics,SUP0085,7526.93,9.31,Pcs,No
+P00003,Soft Drink Crate B,Fmcg,SUP0100,253.01,8.27,Pcs,No
+P00004,Syrup Bottle A,Pharma,SUP0136,2279.87,24.47,Kg,Yes
+P00005,Shampoo X,Fmcg,SUP0022,6492.22,9.58,Kg,No
+P00006,Gauze Roll Pro,Pharma,SUP0138,2516.05,19.61,Kg,Yes
+P00007,Tablet Strip Pro,Pharma,SUP0144,7648.56,19.69,Pcs,Yes
+P00008,Carton Box B,Packaging,SUP0058,4699.05,18.32,Pcs,No
+P00009,Tablet Strip Lite,Pharma,SUP0139,3697.92,17.68,Units,No
+P00010,Bubble Roll X,Packaging,SUP0113,4912.95,9.52,Kg,No
+P00011,Pallet Wrap 500G,Packaging,SUP0137,6558.6,6.78,Kg,Yes
+P00012,Vial Pack 2L,Pharma,SUP0106,6954.32,34.69,Pcs,Yes
+P00013,Bubble Roll 2L,Packaging,SUP0148,6770.29,15.04,Pcs,No
+P00014,Vial Pack Pro,Pharma,SUP0149,5964.49,33.89,Pcs,Yes
+P00015,Display Unit B,Electronics,SUP0073,1547.53,5.27,Kg,No
+P00016,Sensor A,Electronics,SUP0113,3352.905,38.32,Pcs,Yes
+P00017,Bubble Roll A,Packaging,SUP0043,655.64,12.26,Box,No
+P00018,Sensor B,Electronics,SUP0114,3352.905,13.78,Units,No
+P00019,Detergent 500G,Fmcg,SUP0095,1348.72,30.95,Pcs,No
+P00020,Sensor X,Electronics,SUP0039,3716.8,17.72,Pcs,No
+P00021,Display Unit 500G,Electronics,SUP0022,2479.92,24.02,Pcs,Yes
+P00022,Pallet Wrap A,Packaging,SUP0127,4893.3,20.01,Pcs,Yes
+P00023,Filter Pro,Automotive,SUP0045,3284.21,19.02,Pcs,No
+P00024,Filter 500G,Automotive,SUP0129,249.42,16.12,Pcs,Yes
+P00025,Battery Pack 500G,Electronics,SUP0101,721.46,17.53,Box,No
+P00026,Carton Box Lite,Packaging,SUP0045,3352.905,19.02,Pcs,Yes
+P00027,Vial Pack 500G,Pharma,SUP0031,1012.28,17.2,Kg,No
+P00028,Soft Drink Crate 500G,Fmcg,SUP0041,2919.55,35.78,Pcs,Yes
+P00029,Tablet Strip B,Pharma,SUP0099,407.8,19.02,Units,Yes
+P00030,Filter X,Automotive,SUP0096,3357.53,36.08,Pcs,No
+P00031,Display Unit X,Electronics,SUP0117,7112.22,11.7,Box,Yes
+P00032,Bearing 2L,Automotive,SUP0039,8197.49,1.01,Pcs,Yes
+P00033,Display Unit A,Electronics,SUP0108,6835.33,38.9,Kg,No
+P00034,Circuit Board 2L,Electronics,SUP0022,6570.39,25.51,Pcs,No
+P00035,Pallet Wrap 500G,Packaging,SUP0084,2496.91,9.38,Pcs,No
+P00036,Carton Box Pro,Packaging,SUP0054,1196.03,10.64,Pcs,Yes
+P00037,Tablet Strip B,Pharma,SUP0092,1853.93,27.1,Pcs,No
+P00038,Soft Drink Crate A,Fmcg,SUP0032,4141.38,31.25,Box,No
+P00039,Brake Pad 500G,Automotive,SUP0051,3740.99,3.72,Kg,No
+P00040,Display Unit Pro,Electronics,SUP0128,475.47,17.1,Pcs,Yes
+P00041,Bearing Lite,Automotive,SUP0076,4968.59,19.02,Kg,No
+P00042,Label Sheet Lite,Packaging,SUP0005,1742.12,14.4,Pcs,Yes
+P00043,Vial Pack X,Pharma,SUP0072,2395.52,18.89,Box,No
+P00044,Circuit Board 500G,Electronics,SUP0015,4234.33,39.31,Pcs,No
+P00045,Bubble Roll Lite,Packaging,SUP0091,6408.84,7.57,Pcs,No
+P00046,Filter B,Automotive,SUP0135,3352.905,36.72,Pcs,Yes
+P00047,Bubble Roll 2L,Packaging,SUP0135,380.98,14.97,Units,No
+P00048,Gasket 2L,Automotive,SUP0125,2900.32,38.75,Kg,Yes
+P00049,Syrup Bottle X,Pharma,SUP0001,3073.23,30.84,Pcs,Yes
+P00050,Syrup Bottle Pro,Pharma,SUP0020,3759.59,12.81,Pcs,Yes
+P00051,Detergent A,Fmcg,SUP0001,1709.04,29.32,Units,Yes
+P00052,Biscuit Case Pro,Fmcg,SUP0058,3207.6,19.02,Pcs,Yes
+P00053,Brake Pad Pro,Automotive,SUP0141,474.85,39.41,Pcs,No
+P00054,Label Sheet B,Packaging,SUP0142,939.49,11.93,Units,No
+P00055,Shampoo A,Fmcg,SUP0123,321.35,8.32,Pcs,Yes
+P00056,Battery Pack 2L,Electronics,SUP0140,5616.7,35.43,Pcs,No
+P00057,Bearing X,Automotive,SUP0025,2939.54,32.34,Box,No
+P00058,Display Unit Lite,Electronics,SUP0147,5705.43,3.2,Pcs,No
+P00059,Syrup Bottle B,Pharma,SUP0055,1008.99,16.96,Units,Yes
+P00060,Bubble Roll 500G,Packaging,SUP0143,2594.23,34.27,Pcs,No
+P00061,Detergent Lite,Fmcg,SUP0028,2508.5,34.71,Units,Yes
+P00062,Soft Drink Crate B,Fmcg,SUP0103,4105.46,35.16,Pcs,Yes
+P00063,Gasket X,Automotive,SUP0026,201.93,38.97,Kg,Yes
+P00064,Detergent 500G,Fmcg,SUP0133,1192.96,20.64,Kg,No
+P00065,Shampoo Lite,Fmcg,SUP0052,5731.53,18.29,Box,Yes
+P00066,Bearing A,Automotive,SUP0096,3916.85,7.14,Kg,Yes
+P00067,Bubble Roll X,Packaging,SUP0042,5932.96,25.91,Kg,No
+P00068,Tablet Strip 2L,Pharma,SUP0045,7687.04,24.35,Kg,No
+P00069,Biscuit Case X,Fmcg,SUP0102,3352.905,39.98,Kg,No
+P00070,Vial Pack A,Pharma,SUP0084,1771.05,28.46,Kg,Yes
+P00071,Pallet Wrap 500G,Packaging,SUP0082,7487.84,26.23,Kg,No
+P00072,Soft Drink Crate Lite,Fmcg,SUP0057,5563.34,26.89,Pcs,No
+P00073,Bubble Roll X,Packaging,SUP0047,601.99,8.93,Kg,No
+P00074,Gasket 500G,Automotive,SUP0150,1720.54,7.82,Units,No
+P00075,Bearing B,Automotive,SUP0105,491.1,34.5,Pcs,Yes
+P00076,Filter Pro,Automotive,SUP0148,1803.08,30.55,Units,No
+P00077,Soft Drink Crate A,Fmcg,SUP0096,6605.34,30.29,Pcs,No
+P00078,Pallet Wrap B,Packaging,SUP0079,4658.45,1.88,Pcs,No
+P00079,Vial Pack B,Pharma,SUP0092,3445.47,36.28,Pcs,Yes
+P00080,Pallet Wrap Lite,Packaging,SUP0010,1195.34,10.27,Pcs,No
+P00081,Sensor Pro,Electronics,SUP0065,307.32,8.26,Pcs,Yes
+P00082,Detergent Lite,Fmcg,SUP0027,4278.36,31.4,Box,Yes
+P00083,Syrup Bottle B,Pharma,SUP0054,2499.69,0.16,Pcs,Yes
+P00084,Carton Box 2L,Packaging,SUP0060,4497.23,11.88,Pcs,No
+P00085,Battery Pack Pro,Electronics,SUP0012,2854.55,26.55,Kg,Yes
+P00086,Vial Pack 500G,Pharma,SUP0103,5120.24,10.91,Pcs,No
+P00087,Carton Box 500G,Packaging,SUP0124,1093.63,15.22,Pcs,No
+P00088,Soft Drink Crate A,Fmcg,SUP0081,808.35,27.13,Box,Yes
+P00089,Tablet Strip Pro,Pharma,SUP0099,3499.76,22.36,Pcs,No
+P00090,Label Sheet A,Packaging,SUP0062,7282.56,2.06,Units,No
+P00091,Carton Box Pro,Packaging,SUP0115,3830.48,19.92,Pcs,No
+P00092,Detergent A,Fmcg,SUP0078,3074.29,18.28,Pcs,Yes
+P00093,Biscuit Case Pro,Fmcg,SUP0116,4309.37,19.02,Kg,Yes
+P00094,Vial Pack B,Pharma,SUP0105,3980.77,7.88,Units,Yes
+P00095,Shampoo Pro,Fmcg,SUP0032,4219.35,23.59,Pcs,No
+P00096,Tablet Strip Lite,Pharma,SUP0046,3893.33,5.18,Kg,No
+P00097,Soft Drink Crate 500G,Fmcg,SUP0088,8527.93,5.38,Kg,No
+P00098,Filter X,Automotive,SUP0034,1568.32,27.79,Pcs,Yes
+P00099,Gauze Roll 2L,Pharma,SUP0137,5143.01,19.02,Pcs,No
+P00100,Shampoo X,Fmcg,SUP0074,323.95,2.53,Box,No
+P00101,Battery Pack 500G,Electronics,SUP0058,4773.48,31.38,Kg,No
+P00102,Soft Drink Crate 2L,Fmcg,SUP0014,3459.44,8.16,Pcs,Yes
+P00103,Filter X,Automotive,SUP0020,6896.26,29.42,Pcs,No
+P00104,Gasket X,Automotive,SUP0040,1007.46,19.02,Kg,Yes
+P00105,Vial Pack Lite,Pharma,SUP0134,610.95,6.42,Units,No
+P00106,Filter X,Automotive,SUP0136,6913.29,32.96,Pcs,No
+P00107,Bearing Lite,Automotive,SUP0083,1885.74,37.8,Kg,No
+P00108,Vial Pack Pro,Pharma,SUP0050,3758.61,37.93,Pcs,No
+P00109,Pallet Wrap A,Packaging,SUP0112,6045.23,6.19,Kg,No
+P00110,Sensor Lite,Electronics,SUP0067,480.64,25.23,Pcs,No
+P00111,Sensor 500G,Electronics,SUP0019,4927.01,4.29,Kg,No
+P00112,Bearing A,Automotive,SUP0057,3215.99,31.88,Kg,No
+P00113,Gasket 500G,Automotive,SUP0011,5303.96,15.79,Pcs,Yes
+P00114,Bubble Roll 500G,Packaging,SUP0048,1863.03,10.15,Pcs,No
+P00115,Detergent A,Fmcg,SUP0125,1683.39,26.87,Kg,No
+P00116,Bubble Roll 2L,Packaging,SUP0040,3244.27,38.35,Kg,Yes
+P00117,Label Sheet 2L,Packaging,SUP0119,1889.42,12.25,Pcs,No
+P00118,Filter 2L,Automotive,SUP0020,5517.6,25.28,Units,Yes
+P00119,Battery Pack Pro,Electronics,SUP0094,4905.24,30.9,Kg,No
+P00120,Detergent 2L,Fmcg,SUP0043,2897.21,7.21,Pcs,Yes
+P00121,Brake Pad A,Automotive,SUP0011,1599.49,31.67,Pcs,No
+P00122,Battery Pack 2L,Electronics,SUP0068,949.51,15.17,Pcs,No
+P00123,Bearing Pro,Automotive,SUP0125,6109.23,0.31,Pcs,No
+P00124,Carton Box B,Packaging,SUP0031,3348.28,13.24,Pcs,Yes
+P00125,Pallet Wrap B,Packaging,SUP0042,4500.57,1.62,Pcs,No
+P00126,Filter Lite,Automotive,SUP0073,3588.06,24.28,Pcs,No
+P00127,Label Sheet 500G,Packaging,SUP0131,4988.87,27.44,Pcs,Yes
+P00128,Soft Drink Crate Lite,Fmcg,SUP0108,754.13,7.14,Pcs,No
+P00129,Tablet Strip Lite,Pharma,SUP0111,755.94,1.79,Box,Yes
+P00130,Biscuit Case 500G,Fmcg,SUP0026,4781.58,19.11,Pcs,Yes
+P00131,Gauze Roll 2L,Pharma,SUP0134,1439.25,15.03,Kg,No
+P00132,Brake Pad X,Automotive,SUP0109,1230.57,39.67,Box,No
+P00133,Gauze Roll Pro,Pharma,SUP0148,1357.17,15.96,Pcs,Yes
+P00134,Shampoo 500G,Fmcg,SUP0014,756.15,25.45,Pcs,Yes
+P00135,Gauze Roll X,Pharma,SUP0099,589.35,20.86,Pcs,No
+P00136,Soft Drink Crate 500G,Fmcg,SUP0009,124.34,26.98,Pcs,No
+P00137,Battery Pack Pro,Electronics,SUP0133,5257.77,2.79,Kg,No
+P00138,Vial Pack B,Pharma,SUP0117,2924.72,10.48,Pcs,No
+P00139,Battery Pack Lite,Electronics,SUP0148,2024.64,38.64,Box,Yes
+P00140,Soft Drink Crate Pro,Fmcg,SUP0098,7639.29,9.24,Kg,No
+P00141,Tablet Strip X,Pharma,SUP0088,4508.15,7.18,Box,Yes
+P00142,Pallet Wrap 2L,Packaging,SUP0053,3105.64,10.03,Pcs,No
+P00143,Sensor Lite,Electronics,SUP0011,5296.33,12.65,Kg,Yes
+P00144,Bubble Roll B,Packaging,SUP0123,3252.58,15.78,Pcs,Yes
+P00145,Display Unit 2L,Electronics,SUP0026,1760.52,34.48,Kg,Yes
+P00146,Bearing B,Automotive,SUP0108,6424.04,16.05,Pcs,Yes
+P00147,Battery Pack 500G,Electronics,SUP0039,5991.22,7.11,Kg,Yes
+P00148,Gasket Pro,Automotive,SUP0016,4222.08,19.09,Pcs,Yes
+P00149,Gasket 500G,Automotive,SUP0106,2703.79,27.2,Pcs,Yes
+P00150,Gasket 2L,Automotive,SUP0098,4860.6,38.27,Kg,No
+P00151,Gauze Roll B,Pharma,SUP0082,4884.41,24.24,Pcs,Yes
+P00152,Gauze Roll A,Pharma,SUP0065,2557.79,15.91,Pcs,No
+P00153,Sensor A,Electronics,SUP0040,5660.7,35.42,Box,Yes
+P00154,Shampoo A,Fmcg,SUP0084,1136.61,34.84,Pcs,No
+P00155,Syrup Bottle 2L,Pharma,SUP0112,4205.28,19.29,Pcs,Yes
+P00156,Gasket A,Automotive,SUP0089,2505.98,0.38,Pcs,Yes
+P00157,Display Unit 500G,Electronics,SUP0049,6062.29,17.51,Units,No
+P00158,Bubble Roll Lite,Packaging,SUP0070,637.33,21.3,Box,No
+P00159,Pallet Wrap Lite,Packaging,SUP0126,2260.27,6.13,Pcs,No
+P00160,Battery Pack 2L,Electronics,SUP0039,2177.81,13.71,Pcs,Yes
+P00161,Detergent B,Fmcg,SUP0019,2814.04,35.83,Units,No
+P00162,Circuit Board B,Electronics,SUP0051,3451.4,3.8,Box,Yes
+P00163,Biscuit Case 2L,Fmcg,SUP0134,5670.46,25.56,Pcs,Yes
+P00164,Circuit Board B,Electronics,SUP0031,4209.6,19.02,Pcs,No
+P00165,Brake Pad 2L,Automotive,SUP0016,1824.96,6.2,Pcs,No
+P00166,Shampoo 2L,Fmcg,SUP0050,2381.42,14.36,Pcs,Yes
+P00167,Biscuit Case Lite,Fmcg,SUP0083,3929.2,33.26,Pcs,No
+P00168,Syrup Bottle Lite,Pharma,SUP0130,3778.86,35.32,Kg,Yes
+P00169,Brake Pad Pro,Automotive,SUP0128,4872.45,12.94,Pcs,No
+P00170,Tablet Strip B,Pharma,SUP0028,418.05,1.32,Units,Yes
+P00171,Vial Pack 2L,Pharma,SUP0126,331.75,25.57,Units,Yes
+P00172,Battery Pack 500G,Electronics,SUP0133,4284.42,9.28,Box,No
+P00173,Pallet Wrap 2L,Packaging,SUP0148,4175.37,28.12,Pcs,No
+P00174,Label Sheet Lite,Packaging,SUP0091,3952.75,39.87,Units,No
+P00175,Filter 500G,Automotive,SUP0066,3529.87,17.93,Pcs,Yes
+P00176,Tablet Strip X,Pharma,SUP0055,3352.905,32.89,Kg,No
+P00177,Syrup Bottle B,Pharma,SUP0150,696.27,32.45,Units,Yes
+P00178,Battery Pack 500G,Electronics,SUP0148,4845.86,12.05,Units,No
+P00179,Battery Pack Pro,Electronics,SUP0059,2930.5,19.02,Pcs,Yes
+P00180,Syrup Bottle B,Pharma,SUP0101,2617.14,23.03,Units,Yes
+P00181,Shampoo Lite,Fmcg,SUP0103,785.32,20.1,Pcs,No
+P00182,Shampoo B,Fmcg,SUP0135,3812.91,10.69,Pcs,No
+P00183,Soft Drink Crate X,Fmcg,SUP0079,2268.15,24.67,Pcs,No
+P00184,Detergent 2L,Fmcg,SUP0022,5840.37,9.76,Pcs,Yes
+P00185,Battery Pack Pro,Electronics,SUP0054,4093.3,20.95,Pcs,No
+P00186,Display Unit A,Electronics,SUP0073,4573.51,19.02,Pcs,No
+P00187,Biscuit Case X,Fmcg,SUP0075,5776.38,15.26,Pcs,Yes
+P00188,Detergent Pro,Fmcg,SUP0006,1375.55,21.2,Units,No
+P00189,Battery Pack X,Electronics,SUP0071,4623.39,35.15,Pcs,No
+P00190,Filter 2L,Automotive,SUP0098,1340.1,22.94,Kg,Yes
+P00191,Shampoo Lite,Fmcg,SUP0036,1256.43,35.95,Units,No
+P00192,Syrup Bottle 2L,Pharma,SUP0038,2385.9,35.21,Units,Yes
+P00193,Biscuit Case B,Fmcg,SUP0069,956.61,19.02,Pcs,Yes
+P00194,Label Sheet 500G,Packaging,SUP0036,4855.89,1.34,Pcs,Yes
+P00195,Shampoo 500G,Fmcg,SUP0113,6659.99,34.68,Units,No
+P00196,Display Unit 2L,Electronics,SUP0135,4962.34,18.09,Pcs,Yes
+P00197,Gauze Roll Pro,Pharma,SUP0013,5546.6,15.95,Kg,Yes
+P00198,Label Sheet 2L,Packaging,SUP0119,2590.94,20.05,Pcs,No
+P00199,Biscuit Case Lite,Fmcg,SUP0117,2775.61,27.68,Pcs,No
+P00200,Sensor A,Electronics,SUP0131,5460.62,15.26,Kg,No
+P00201,Pallet Wrap Pro,Packaging,SUP0115,1455.79,4.75,Box,No
+P00202,Vial Pack Pro,Pharma,SUP0127,117.01,26.4,Pcs,No
+P00203,Tablet Strip Lite,Pharma,SUP0013,1837.12,19.02,Pcs,Yes
+P00204,Brake Pad B,Automotive,SUP0147,367.7,29.99,Pcs,No
+P00205,Gasket A,Automotive,SUP0017,2533.21,4.92,Kg,No
+P00206,Shampoo A,Fmcg,SUP0136,5326.96,27.56,Kg,No
+P00207,Vial Pack Lite,Pharma,SUP0145,1973.08,25.29,Pcs,Yes
+P00208,Filter 2L,Automotive,SUP0054,31.12,13.39,Box,No
+P00209,Bubble Roll X,Packaging,SUP0002,1476.81,13.69,Pcs,No
+P00210,Bubble Roll Pro,Packaging,SUP0035,7283.41,18.45,Kg,Yes
+P00211,Detergent 2L,Fmcg,SUP0138,5472.35,27.44,Kg,No
+P00212,Bubble Roll Pro,Packaging,SUP0147,5626.31,4.72,Kg,Yes
+P00213,Battery Pack B,Electronics,SUP0056,3013.26,19.02,Box,No
+P00214,Detergent B,Fmcg,SUP0135,6932.4,5.77,Pcs,Yes
+P00215,Display Unit A,Electronics,SUP0023,3325.79,1.89,Kg,No
+P00216,Vial Pack B,Pharma,SUP0137,3991.9,26.86,Pcs,Yes
+P00217,Sensor A,Electronics,SUP0141,7148.89,37.73,Box,No
+P00218,Battery Pack Pro,Electronics,SUP0121,4110.37,2.2,Pcs,Yes
+P00219,Vial Pack 2L,Pharma,SUP0021,2635.32,3.76,Pcs,No
+P00220,Biscuit Case Pro,Fmcg,SUP0037,5476.15,15.71,Kg,Yes
+P00221,Soft Drink Crate X,Fmcg,SUP0073,244.6,5.14,Pcs,Yes
+P00222,Tablet Strip Pro,Pharma,SUP0063,5842.06,15.38,Units,No
+P00223,Vial Pack 2L,Pharma,SUP0147,3456.49,23.86,Pcs,Yes
+P00224,Bubble Roll A,Packaging,SUP0098,5491.25,26.42,Pcs,No
+P00225,Pallet Wrap Lite,Packaging,SUP0053,2967.78,31.78,Units,Yes
+P00226,Sensor 500G,Electronics,SUP0016,4466.94,19.02,Kg,No
+P00227,Brake Pad Pro,Automotive,SUP0098,1896.34,21.83,Pcs,No
+P00228,Label Sheet Pro,Packaging,SUP0033,3352.905,25.95,Pcs,No
+P00229,Carton Box 500G,Packaging,SUP0109,1170.5,16.99,Units,Yes
+P00230,Pallet Wrap Pro,Packaging,SUP0129,2360.0,21.87,Pcs,Yes
+P00231,Brake Pad A,Automotive,SUP0135,5159.6,3.18,Pcs,Yes
+P00232,Detergent Lite,Fmcg,SUP0088,5062.72,20.53,Kg,No
+P00233,Gasket Lite,Automotive,SUP0145,1642.4,18.95,Pcs,Yes
+P00234,Tablet Strip Lite,Pharma,SUP0065,1676.83,11.04,Pcs,No
+P00235,Syrup Bottle B,Pharma,SUP0061,4487.69,19.02,Pcs,No
+P00236,Syrup Bottle Pro,Pharma,SUP0113,6819.0,29.39,Kg,No
+P00237,Circuit Board Pro,Electronics,SUP0060,3340.87,15.63,Units,No
+P00238,Bearing Lite,Automotive,SUP0025,2539.43,17.3,Kg,Yes
+P00239,Gasket Lite,Automotive,SUP0062,5134.83,27.12,Kg,No
+P00240,Sensor A,Electronics,SUP0115,4612.84,11.37,Pcs,No
+P00241,Circuit Board 2L,Electronics,SUP0034,7351.95,36.0,Pcs,No
+P00242,Bubble Roll A,Packaging,SUP0110,2323.11,31.24,Pcs,No
+P00243,Biscuit Case 500G,Fmcg,SUP0018,6378.05,8.07,Pcs,No
+P00244,Label Sheet Pro,Packaging,SUP0009,1717.09,29.12,Pcs,Yes
+P00245,Carton Box X,Packaging,SUP0101,7303.04,37.6,Units,No
+P00246,Circuit Board 500G,Electronics,SUP0146,64.48,19.02,Pcs,Yes
+P00247,Vial Pack 500G,Pharma,SUP0046,598.09,26.45,Units,No
+P00248,Bearing 2L,Automotive,SUP0050,682.94,23.74,Pcs,No
+P00249,Bearing Pro,Automotive,SUP0010,4511.4,19.02,Pcs,Yes
+P00250,Gauze Roll Lite,Pharma,SUP0060,3352.905,5.71,Pcs,No
+P00251,Pallet Wrap X,Packaging,SUP0117,141.23,2.61,Pcs,Yes
+P00252,Syrup Bottle X,Pharma,SUP0103,415.14,27.38,Kg,Yes
+P00253,Circuit Board B,Electronics,SUP0095,2002.8,19.02,Pcs,No
+P00254,Carton Box A,Packaging,SUP0073,5089.25,31.7,Pcs,Yes
+P00255,Bubble Roll B,Packaging,SUP0047,3644.57,3.57,Kg,Yes
+P00256,Detergent Lite,Fmcg,SUP0093,3452.92,25.08,Pcs,Yes
+P00257,Circuit Board Pro,Electronics,SUP0012,6103.01,11.44,Kg,Yes
+P00258,Sensor B,Electronics,SUP0125,6478.11,9.45,Kg,No
+P00259,Bubble Roll B,Packaging,SUP0106,1372.15,8.87,Pcs,No
+P00260,Shampoo B,Fmcg,SUP0118,1673.92,39.02,Pcs,No
+P00261,Tablet Strip Pro,Pharma,SUP0088,1669.39,24.17,Pcs,No
+P00262,Carton Box 500G,Packaging,SUP0122,3033.41,29.21,Box,Yes
+P00263,Bearing Lite,Automotive,SUP0002,5010.31,1.65,Pcs,No
+P00264,Gauze Roll 500G,Pharma,SUP0062,3991.88,0.55,Box,No
+P00265,Gasket A,Automotive,SUP0042,2178.07,19.02,Pcs,Yes
+P00266,Label Sheet 2L,Packaging,SUP0001,1609.24,27.65,Kg,No
+P00267,Filter X,Automotive,SUP0132,4560.42,4.48,Pcs,Yes
+P00268,Filter Lite,Automotive,SUP0036,5175.24,4.59,Box,Yes
+P00269,Gasket Pro,Automotive,SUP0096,6524.19,20.08,Pcs,No
+P00270,Vial Pack 2L,Pharma,SUP0049,3083.14,15.66,Pcs,No
+P00271,Bubble Roll B,Packaging,SUP0006,695.52,27.31,Pcs,Yes
+P00272,Soft Drink Crate B,Fmcg,SUP0134,4118.71,13.74,Kg,Yes
+P00273,Gauze Roll 500G,Pharma,SUP0059,3444.59,11.56,Pcs,Yes
+P00274,Bearing B,Automotive,SUP0047,7330.93,27.73,Pcs,No
+P00275,Carton Box B,Packaging,SUP0048,297.28,1.44,Kg,No
+P00276,Bearing X,Automotive,SUP0104,3287.68,37.91,Pcs,No
+P00277,Vial Pack X,Pharma,SUP0038,4238.6,4.54,Pcs,No
+P00278,Tablet Strip 500G,Pharma,SUP0024,2146.64,25.67,Box,Yes
+P00279,Carton Box 2L,Packaging,SUP0132,739.33,12.74,Pcs,Yes
+P00280,Shampoo Pro,Fmcg,SUP0089,5017.36,17.85,Box,Yes
+P00281,Soft Drink Crate Pro,Fmcg,SUP0036,2425.07,12.16,Kg,No
+P00282,Gauze Roll X,Pharma,SUP0119,638.5,33.3,Pcs,No
+P00283,Gasket B,Automotive,SUP0040,4013.39,25.64,Pcs,Yes
+P00284,Shampoo B,Fmcg,SUP0127,3905.63,14.5,Units,Yes
+P00285,Detergent A,Fmcg,SUP0149,3030.23,18.47,Kg,No
+P00286,Battery Pack X,Electronics,SUP0136,2810.4,30.67,Pcs,No
+P00287,Vial Pack 2L,Pharma,SUP0093,7327.47,14.1,Pcs,No
+P00288,Gasket B,Automotive,SUP0129,5412.61,31.81,Pcs,No
+P00289,Detergent A,Fmcg,SUP0093,715.71,35.59,Kg,No
+P00290,Brake Pad B,Automotive,SUP0059,4409.59,5.25,Pcs,No
+P00291,Display Unit A,Electronics,SUP0132,4283.51,19.02,Kg,No
+P00292,Sensor B,Electronics,SUP0008,5723.99,29.86,Kg,Yes
+P00293,Pallet Wrap 500G,Packaging,SUP0136,2909.13,38.57,Pcs,No
+P00294,Label Sheet Pro,Packaging,SUP0047,2790.67,16.99,Units,No
+P00295,Brake Pad Pro,Automotive,SUP0074,3425.59,19.77,Pcs,Yes
+P00296,Shampoo 500G,Fmcg,SUP0122,3621.53,39.95,Pcs,No
+P00297,Detergent 2L,Fmcg,SUP0044,844.68,8.0,Units,No
+P00298,Label Sheet 2L,Packaging,SUP0070,4702.66,26.68,Pcs,No
+P00299,Filter X,Automotive,SUP0035,4519.86,19.02,Pcs,No
+P00300,Biscuit Case A,Fmcg,SUP0134,1198.56,8.12,Pcs,No

@@ -1,0 +1,21 @@
+﻿warehouse_id,warehouse_name,city,state,capacity_units,type
+WH01,Bengaluru DC-9,Bengaluru,Karnataka,5000,Ambient
+WH02,Pune DC-2,Pune,Maharashtra,25000,Bonded
+WH03,Ahmedabad DC-1,Ahmedabad,Gujarat,40000,Cold Chain
+WH04,Ahmedabad DC-7,Ahmedabad,Gujarat,10000,Ambient
+WH05,Jaipur DC-8,Jaipur,Rajasthan,10000,Bonded
+WH06,Visakhapatnam DC-3,Visakhapatnam,Andhra Pradesh,10000,Ambient
+WH07,Pune DC-6,Pune,Maharashtra,5000,Ambient
+WH08,Jaipur DC-1,Jaipur,Rajasthan,5000,Ambient
+WH09,Pune DC-2,Pune,Maharashtra,25000,Ambient
+WH10,Hyderabad DC-4,Hyderabad,Telangana,10000,Ambient
+WH11,Bengaluru DC-2,Bengaluru,Karnataka,10000,Ambient
+WH12,Ahmedabad DC-7,Ahmedabad,Gujarat,40000,Ambient
+WH13,Lucknow DC-8,Lucknow,Uttar Pradesh,25000,Ambient
+WH14,Pune DC-6,Pune,Maharashtra,10000,Cold Chain
+WH15,Kolkata DC-8,Kolkata,West Bengal,10000,Cold Chain
+WH16,Jaipur DC-5,Jaipur,Rajasthan,10000,Ambient
+WH17,Visakhapatnam DC-4,Visakhapatnam,Andhra Pradesh,25000,Cold Chain
+WH18,Jaipur DC-2,Jaipur,Rajasthan,10000,Ambient
+WH19,Mumbai DC-9,Mumbai,Maharashtra,10000,Ambient
+WH20,Visakhapatnam DC-5,Visakhapatnam,Andhra Pradesh,25000,Bonded

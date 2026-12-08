@@ -1,0 +1,9 @@
+Dataset,Rows,Columns,Extra columns removed,Blank rows removed,Duplicate rows removed,Invalid dates,Missing cells retained
+carriers.csv,30,6,0,0,0,0,0
+customer_complaints.csv,450,9,0,0,0,0,0
+inventory.csv,1500,9,0,0,0,0,0
+orders.csv,5885,11,0,0,0,0,0
+products.csv,300,8,0,0,0,0,0
+shipments.csv,6000,13,0,0,0,0,0
+suppliers.csv,145,10,4,0,5,0,6
+warehouses.csv,20,6,0,0,0,0,0
